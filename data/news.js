@@ -1,16 +1,112 @@
 window.NASA_NEWS = {
-  "updated_at": "2026-12-01T17:42:01+00:00",
+  "updated_at": "2026-12-02T22:58:04+00:00",
   "status": "updated",
   "sources": [
-    "NASA Technology",
-    "NASA Artemis",
-    "NASA Space Station",
+    "NASA Image of the Day",
     "NASA mission blogs",
     "NASA Artemis missions",
+    "NASA Artemis",
+    "NASA Space Station",
     "NASA news",
-    "NASA Image of the Day"
+    "NASA Technology"
   ],
   "articles": [
+    {
+      "title": "Tons of New Science and Supplies Unpacked and Activated Aboard Station",
+      "category": "Science",
+      "published": "2026-12-02T20:39:32+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/",
+      "summary": "Two new cargo spacecraft arrived at the International Space Station within one week of each other replenishing the Expedition 75 crew with nearly nine tons of science and supplies. The seven orbital residents have been busy since ",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "category": "Space Station",
+      "published": "2026-12-02T20:22:56+00:00",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+      "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. ",
+      "source": "NASA Space Station"
+    },
+    {
+      "title": "Approach Above Africa",
+      "category": "Space Station",
+      "published": "2026-12-02T18:18:09+00:00",
+      "url": "https://www.nasa.gov/image-article/approach-above-africa/",
+      "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Al",
+      "source": "NASA Space Station"
+    },
+    {
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "category": "Other",
+      "published": "2026-12-02T17:55:37+00:00",
+      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+      "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing th",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA-Funded Study Finds Signs of Earth’s Oxygen History in Proteins",
+      "category": "Science",
+      "published": "2026-12-02T17:50:38+00:00",
+      "url": "https://science.nasa.gov/blogs/science-news/2026/12/02/signs-of-earths-oxygen-history-in-proteins/",
+      "summary": "Over billions of years, Earth’s changing atmosphere may have left clues in the proteins of organisms alive today.",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+      "category": "Other",
+      "published": "2026-12-02T17:04:56+00:00",
+      "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+      "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting ",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Wallops to Support December Sounding Rocket Launch",
+      "category": "Other",
+      "published": "2026-12-02T15:45:00+00:00",
+      "url": "https://www.nasa.gov/blogs/general-blog/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
+      "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 3-18, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or li",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+      "category": "Other",
+      "published": "2026-12-02T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+      "summary": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of o",
+      "source": "NASA news"
+    },
+    {
+      "title": "Shades of Autumn and Winter in Japan",
+      "category": "Other",
+      "published": "2026-12-02T05:01:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+      "summary": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Eyes software: November release notes",
+      "category": "Other",
+      "published": "2026-12-02T00:20:03+00:00",
+      "url": "https://science.nasa.gov/blogs/eyes/2026/12/01/nasas-eyes-software-november-release-notes/",
+      "summary": "A new version of Eyes on the Solar System was released on November 11, 2026, containing two new features and three new spacecraft. The biggest event was the celebration of Voyager 1 reaching a distance milestone of one light-day a",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "category": "Other",
+      "published": "2026-12-01T20:00:48+00:00",
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "source": "NASA news"
+    },
+    {
+      "title": "Something Old, Something New, Something Borrowed, Something Hyperspectral",
+      "category": "Other",
+      "published": "2026-12-01T17:00:42+00:00",
+      "url": "https://science.nasa.gov/blogs/notes-from-the-field/2026/12/01/something-old-something-new-something-borrowed-something-hyperspectral/",
+      "summary": "The NASA PACE Validation Science Team partnered with long-running monitoring programs in the North Pacific",
+      "source": "NASA mission blogs"
+    },
     {
       "title": "What’s Up: December 2026 Skywatching Tips from NASA",
       "category": "Other",
@@ -714,111 +810,15 @@ window.NASA_NEWS = {
       "url": "https://www.nasa.gov/blogs/spacestation/2026/11/18/nasa-spacex-prepare-for-dragon-undocking-as-science-packing-continues/",
       "summary": "Due to unfavorable weather, NASA and SpaceX are standing down from Wednesday’s undocking opportunity of the Dragon cargo spacecraft that arrived at the International Space Station on Oct. 15.",
       "source": "NASA mission blogs"
-    },
-    {
-      "title": "MAF EAP – Holidays – How to manage the BAH HUMBUG that tries to sneak in",
-      "category": "Other",
-      "published": "2026-11-18T18:58:27+00:00",
-      "url": "https://www.nasa.gov/centers-and-facilities/michoud/maf-eap/maf-eap-holidays-how-to-manage-the-bah-humbug-that-tries-to-sneak-in/",
-      "summary": "Holidays are often a fun break during a busy year – a long weekend here and there is an event many of us can get behind. However, when a short holiday break turns into a full holiday season, we know that this is a different “ball ",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Announces Mid-Power Electric Rocket Challenge for US Companies",
-      "category": "Other",
-      "published": "2026-11-18T18:12:32+00:00",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-announces-mid-power-electric-rocket-challenge-for-us-companies/",
-      "summary": "NASA launched a new competition inviting U.S. companies to produce prototypes of mid-power Hall effect thrusters – a type of electric propulsion system considered crucial for future space operations and exploration. Hall effect th",
-      "source": "NASA news"
-    },
-    {
-      "title": "Empire State Building Goes Gold for Voyager",
-      "category": "Other",
-      "published": "2026-11-18T17:50:26+00:00",
-      "url": "https://www.nasa.gov/image-article/empire-state-building-goes-gold-for-voyager/",
-      "summary": "The Empire State Building is seen illuminated in gold to celebrate NASA’s Voyager 1 spacecraft as it was about to pass one light-day away from Earth, a distance reached by no other human-made object, Nov. 17, 2026. The color gold ",
-      "source": "NASA news"
-    },
-    {
-      "title": "What Is the Moon Base?",
-      "category": "Other",
-      "published": "2026-11-18T17:36:03+00:00",
-      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-moon-base/",
-      "summary": "This article is for students. NASA is returning astronauts to the Moon – and this time they will spend more time on the lunar surface. The Moon Base is humanity’s first lunar outpost. It will be a place where astronauts live, work",
-      "source": "NASA news"
-    },
-    {
-      "title": "Thank You for Doing NASA Science!",
-      "category": "Science",
-      "published": "2026-11-18T17:32:52+00:00",
-      "url": "https://science.nasa.gov/get-involved/citizen-science/thank-you-for-doing-nasa-science/",
-      "summary": "It’s Thanksgiving time, and we’re giving thanks to you for doing NASA Science with us! You and NASA’s other volunteers have enabled an incredible banquet of discoveries—by taking data, analyzing data, writing code, writing papers,",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Completes Prelaunch Instrument Testing for Hydrosat Osiris",
-      "category": "Other",
-      "published": "2026-11-18T16:37:15+00:00",
-      "url": "https://www.nasa.gov/blogs/smallsatellites/2026/11/18/nasa-completes-prelaunch-instrument-testing-for-hydrosat-osiris/",
-      "summary": "Satellites designed to track water dynamics and temperature changes across Earth’s surface launch in 2027",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Data Clinches First-of-Its-Kind Stellar Merger",
-      "category": "Other",
-      "published": "2026-11-18T16:00:00+00:00",
-      "url": "https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/",
-      "summary": "Researchers recently identified a first of its kind: A star slightly less massive than the Sun spiraled into and merged with a puffy supergiant star at the outskirts of our neighboring Andromeda galaxy. They nicknamed the newly si",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA, SpaceX Stand Down from Dragon’s Undocking on Wednesday",
-      "category": "Other",
-      "published": "2026-11-18T06:44:57+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/18/nasa-spacex-stand-down-from-dragons-undocking-on-wednesday/",
-      "summary": "NASA and SpaceX are standing down from Wednesday's Dragon undocking opportunity from the International Space Station due to unfavorable weather conditions at the splashdown sites off the coast of California.",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "APOD: 2026 November 18 – An M-class Solar Flare",
-      "category": "Science",
-      "published": "2026-11-18T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-18-an-m-class-solar-flare/",
-      "summary": "APOD Science APOD APOD: 2026 November 18 – An… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of o",
-      "source": "NASA news"
-    },
-    {
-      "title": "Sierra Snow Season Spins Up",
-      "category": "Other",
-      "published": "2026-11-18T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/sierra-snow-season-spins-up/",
-      "summary": "A widespread, early-season snowstorm blanketed California’s mountains in white in mid-November 2026.",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Launches Nuclear Power Systems Student Contest",
-      "category": "Other",
-      "published": "2026-11-17T22:02:48+00:00",
-      "url": "https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest/",
-      "summary": "NASA’s Power to Explore Student Challenge kicked off Tuesday, Nov. 17. The science, engineering, technology, and mathematics (STEM) challenge invites kindergarten through 12th grade students in the United States to learn about spa",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Space Apps Challenge Breaks Global Hackathon Records",
-      "category": "Other",
-      "published": "2026-11-17T21:50:34+00:00",
-      "url": "https://science.nasa.gov/open-science/nasa-space-apps-challenge-breaks-global-hackathon-records/",
-      "summary": "On Nov. 14 and 15, NASA held the annual Space Apps Challenge with a record-breaking 181,835 registered participants taking part in 593 events around the world. The annual hackathon invites participants to use NASA’s open data to a",
-      "source": "NASA news"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "Hubble Spots Sea of Stars",
-    "url": "https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
-    "published": "2026-12-01T16:14:00+00:00",
+    "title": "Approach Above Africa",
+    "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg",
+    "published": "2026-12-02T18:18:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 };
