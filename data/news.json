@@ -1,16 +1,120 @@
 {
-  "updated_at": "2026-12-02T22:58:04+00:00",
+  "updated_at": "2026-12-04T02:13:32+00:00",
   "status": "updated",
   "sources": [
-    "NASA Image of the Day",
-    "NASA mission blogs",
-    "NASA Artemis missions",
     "NASA Artemis",
     "NASA Space Station",
+    "NASA Artemis missions",
+    "NASA mission blogs",
+    "NASA Technology",
     "NASA news",
-    "NASA Technology"
+    "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "NASA’s Europa Clipper Successfully Completes Earth Gravity Assist",
+      "category": "Science",
+      "published": "2026-12-04T00:28:26+00:00",
+      "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+      "summary": "At 3:14 p.m. EST on Tuesday, Dec. 3, NASA’s Europa Clipper swung by Earth at an altitude of only 2,006 miles (3,228 kilometers). The spacecraft is in good shape, operating normally, and on track for Jupiter’s moon Europa, where it",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA X-59 Explainer: Science Behind X-59’s Quiet Supersonic Shape",
+      "category": "Science",
+      "published": "2026-12-03T23:22:57+00:00",
+      "url": "https://www.nasa.gov/blogs/quesst/2026/12/03/nasa-x-59-explainer-science-behind-x-59s-quiet-supersonic-shape/",
+      "summary": "One thing about NASA’s X-59 is immediately obvious — it does not look like most airplanes. Long and thin, the X-59 cuts a distinctive, dart-like profile. Those features aren’t simply for appearance. The X-59 was built to fly faste",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "category": "Other",
+      "published": "2026-12-03T21:14:28+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has",
+      "source": "NASA news"
+    },
+    {
+      "title": "Team Investigates Communication Issue with NASA’s EZIE Mission",
+      "category": "Other",
+      "published": "2026-12-03T21:03:28+00:00",
+      "url": "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/",
+      "summary": "NASA is working to establish communication with one of its three EZIE (Electrojet Zeeman Imaging Explorer) spacecraft, which stopped communicating with ground stations in early October. Team members believe the spacecraft is in sa",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+      "category": "Other",
+      "published": "2026-12-03T19:27:00+00:00",
+      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+      "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+      "source": "NASA news"
+    },
+    {
+      "title": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights",
+      "category": "Other",
+      "published": "2026-12-03T19:00:01+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
+      "summary": "The Expedition 75 crew members have begun new medicine experiments recently delivered aboard a U.S. cargo spacecraft to advance human health. Meanwhile, the International Space Station residents are also keeping up Earth observati",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+      "category": "Other",
+      "published": "2026-12-03T18:00:00+00:00",
+      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+      "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push t",
+      "source": "NASA news"
+    },
+    {
+      "title": "I Am Artemis: Patricia Ortiz",
+      "category": "Artemis",
+      "published": "2026-12-03T17:00:00+00:00",
+      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+      "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric ent",
+      "source": "NASA Artemis missions"
+    },
+    {
+      "title": "Astronaut Installs IROSA",
+      "category": "Space Station",
+      "published": "2026-12-03T15:40:36+00:00",
+      "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+      "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases t",
+      "source": "NASA Space Station"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+      "category": "Science",
+      "published": "2026-12-03T07:56:43+00:00",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+      "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American collea",
+      "source": "NASA news"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+      "category": "Other",
+      "published": "2026-12-03T07:12:31+00:00",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+      "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped b",
+      "source": "NASA news"
+    },
+    {
+      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+      "category": "Other",
+      "published": "2026-12-03T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+      "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of o",
+      "source": "NASA news"
+    },
+    {
+      "title": "America’s First Homestead Claim",
+      "category": "Other",
+      "published": "2026-12-03T05:01:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+      "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
+      "source": "NASA news"
+    },
     {
       "title": "Tons of New Science and Supplies Unpacked and Activated Aboard Station",
       "category": "Science",
@@ -64,6 +168,14 @@
       "category": "Other",
       "published": "2026-12-02T15:45:00+00:00",
       "url": "https://www.nasa.gov/blogs/general-blog/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
+      "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 3-18, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or li",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA Wallops to Support December Sounding Rocket Launch",
+      "category": "Other",
+      "published": "2026-12-02T15:45:00+00:00",
+      "url": "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
       "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 3-18, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or li",
       "source": "NASA mission blogs"
     },
@@ -698,127 +810,15 @@
       "url": "https://science.nasa.gov/blogs/planetary-expeditions/2026/11/19/nasa-arizona-field-investigations-advance-planetary-science/",
       "summary": "To better understand processes shaping Earth, the Moon, Mars, and worlds beyond, NASA’s Goddard Instrument Field Team headed to Flagstaff, Arizona.",
       "source": "NASA mission blogs"
-    },
-    {
-      "title": "Science and Suits Fill Schedule as Crew Preps for Cargo Missions",
-      "category": "Science",
-      "published": "2026-11-19T21:02:23+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/19/science-and-suits-fill-schedule-as-crew-preps-for-cargo-missions/",
-      "summary": "The Expedition 75 crew spent Thursday on a variety of research including an exercise study and a space physics investigation and servicing spacesuits. The orbital residents are also gearing up for a variety of cargo missions depar",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Challenge: Public Input on Life and the World in 2075",
-      "category": "Other",
-      "published": "2026-11-19T19:34:20+00:00",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/challenge-public-input-on-life-and-the-world-in-2075/",
-      "summary": "NASA’s Transformational Tools and Technologies (TTT) is gathering public perspectives on life today and how the world may change by 2075. This challenge asks for conceptual ideas about life in 2075 across four challenge topics. Id",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Perseverance, Odyssey Teams Investigate Technical Issues",
-      "category": "Mars",
-      "published": "2026-11-19T18:51:54+00:00",
-      "url": "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/",
-      "summary": "NASA teams supporting the agency’s Perseverance Mars rover and 2001 Mars Odyssey orbiter missions are investigating separate technical issues affecting science operations on the two missions. Out of an abundance of caution, scienc",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Science Data Powers New Method to Discover Hard-to-Find Pulsars",
-      "category": "Science",
-      "published": "2026-11-19T15:33:55+00:00",
-      "url": "https://science.nasa.gov/open-science/fermi-data-pulsar-discovery/",
-      "summary": "Open data from NASA’s Fermi mission helped an international team of scientists develop a method for finding pulsars about a million times faster than before.",
-      "source": "NASA news"
-    },
-    {
-      "title": "Lake Pelku",
-      "category": "Space Station",
-      "published": "2026-11-19T15:32:39+00:00",
-      "url": "https://www.nasa.gov/image-article/lake-pelku/",
-      "summary": "An astronaut on the International Space Station captured this photograph of Lake Pelku (near center) as the station orbited above Asia. The International Space Station serves as a unique platform for observing Earth with both hand",
-      "source": "NASA Space Station"
-    },
-    {
-      "title": "NASA Conducts Latest RS-25 Engine Test in Support of Future Artemis Missions",
-      "category": "Artemis",
-      "published": "2026-11-19T14:44:39+00:00",
-      "url": "https://www.nasa.gov/image-article/latest-rs-25-engine-test-in-support-of-future-artemis-missions/",
-      "summary": "NASA tested RS-25 engine No. 10001 on Nov. 18 on the Fred Haise Test Stand at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. Test teams fired the developmental engine for the planned duration of three minutes and 20 ",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth",
-      "category": "Science",
-      "published": "2026-11-19T14:31:15+00:00",
-      "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
-      "summary": "NASA’s Voyager 1 probe, humanity’s farthest-flying spacecraft, has reached one light-day from Earth, after more than 49 years of constant travel. A light-day is the distance light travels in 24 hours, equaling about 16.1 billion m",
-      "source": "NASA news"
-    },
-    {
-      "title": "APOD: 2026 November 19 – The Horsehead and Flame Nebulas",
-      "category": "Other",
-      "published": "2026-11-19T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-19-the-horsehead-and-flame-nebulas/",
-      "summary": "APOD Science APOD APOD: 2026 November 19 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of ",
-      "source": "NASA news"
-    },
-    {
-      "title": "El Niño Rains Paint the Atacama",
-      "category": "Other",
-      "published": "2026-11-19T05:00:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama/",
-      "summary": "Winter precipitation helped wake dormant seeds in northern Chile, carpeting the desert with what may be the region’s most extensive flowering of the satellite era.",
-      "source": "NASA news"
-    },
-    {
-      "title": "Voyager 1 Engineers Analyze Data Issue, Ready to Confirm Light-day",
-      "category": "Engineering",
-      "published": "2026-11-19T01:37:26+00:00",
-      "url": "https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/",
-      "summary": "On Nov. 14, the Voyager 1 mission team became aware that the spacecraft had stopped sending science and engineering data after a NASA Deep Space Network (DSN) antenna in Canberra, Australia, “locked on” to the spacecraft and recei",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Sets Coverage for Northrop Grumman CRS-25 Launch, Prelaunch",
-      "category": "Space Station",
-      "published": "2026-11-18T22:19:17+00:00",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
-      "summary": "NASA, Northrop Grumman, and SpaceX are targeting no earlier than 10:47 a.m. EST, Sunday, Nov. 29, for the next launch delivering science investigations, supplies, and equipment to the International Space Station. The agency also w",
-      "source": "NASA Space Station"
-    },
-    {
-      "title": "NASA Scientists Find Clues to Ancient Ice Beyond Neptune",
-      "category": "Other",
-      "published": "2026-11-18T20:54:51+00:00",
-      "url": "https://science.nasa.gov/blogs/science-news/2026/11/18/nasa-scientists-find-clues-to-ancient-ice-beyond-neptune/",
-      "summary": "A new NASA study of space dust particles traced to the Kuiper Belt provides the strongest evidence yet for an ancient reservoir of ice enriched in heavier oxygen isotopes. The findings help scientists better understand the movemen",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Researchers Create 3D Maps of California to Assess Wildfire Risk",
-      "category": "Other",
-      "published": "2026-11-18T19:20:11+00:00",
-      "url": "https://science.nasa.gov/blogs/science-news/2026/11/18/california-wildfire-risk-3d-maps/",
-      "summary": "NASA researchers have produced detailed 3D topography maps for all of California, down to the scale of a single tree.",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA, SpaceX Prepare for Dragon Undocking as Science Packing Continues",
-      "category": "Science",
-      "published": "2026-11-18T19:09:48+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/18/nasa-spacex-prepare-for-dragon-undocking-as-science-packing-continues/",
-      "summary": "Due to unfavorable weather, NASA and SpaceX are standing down from Wednesday’s undocking opportunity of the Dragon cargo spacecraft that arrived at the International Space Station on Oct. 15.",
-      "source": "NASA mission blogs"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "Approach Above Africa",
-    "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg",
-    "published": "2026-12-02T18:18:00+00:00",
+    "title": "Astronaut Installs IROSA",
+    "url": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
+    "published": "2026-12-03T15:41:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 }
