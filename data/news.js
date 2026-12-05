@@ -1,16 +1,80 @@
 window.NASA_NEWS = {
-  "updated_at": "2026-12-04T02:13:32+00:00",
+  "updated_at": "2026-12-05T09:25:33+00:00",
   "status": "updated",
   "sources": [
     "NASA Artemis",
-    "NASA Space Station",
-    "NASA Artemis missions",
     "NASA mission blogs",
+    "NASA Space Station",
     "NASA Technology",
     "NASA news",
+    "NASA Artemis missions",
     "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "category": "Other",
+      "published": "2026-12-05T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our f",
+      "source": "NASA news"
+    },
+    {
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "category": "Other",
+      "published": "2026-12-05T00:20:06+00:00",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Stem and Muscle Cell Observations on Station Advancing Human Health",
+      "category": "Other",
+      "published": "2026-12-04T19:56:41+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/",
+      "summary": "Space biology and cargo operations wrapped up the week aboard the International Space Station. Expedition 75 peered at stem and muscle cell samples through specialized microscopes, continued unpacking a pair of cargo spacecraft, a",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Artemis III Crew Inspects Orion",
+      "category": "Artemis",
+      "published": "2026-12-04T17:19:39+00:00",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "category": "Other",
+      "published": "2026-12-04T15:22:27+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "category": "Artemis",
+      "published": "2026-12-04T15:01:22+00:00",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during th",
+      "source": "NASA Technology"
+    },
+    {
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "category": "Other",
+      "published": "2026-12-04T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our f",
+      "source": "NASA news"
+    },
+    {
+      "title": "Major Storm Soaks Southern California",
+      "category": "Other",
+      "published": "2026-12-04T05:01:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+      "source": "NASA news"
+    },
     {
       "title": "NASA’s Europa Clipper Successfully Completes Earth Gravity Assist",
       "category": "Science",
@@ -746,79 +810,15 @@ window.NASA_NEWS = {
       "url": "https://www.nasa.gov/blogs/general-blog/2026/11/20/dragon-undocks-from-station-packed-with-science-and-cargo/",
       "summary": "At 12:05 p.m. EST, the unpiloted SpaceX Dragon spacecraft undocked from the space-facing port of the International Space Station's Harmony module following a command from SpaceX ground controllers.",
       "source": "NASA mission blogs"
-    },
-    {
-      "title": "Dragon Undocks from Station Packed With Science and Cargo",
-      "category": "Science",
-      "published": "2026-11-20T17:08:20+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/20/dragon-undocks-from-station-packed-with-science-and-cargo/",
-      "summary": "At 12:05 p.m. EST, the unpiloted SpaceX Dragon spacecraft undocked from the space-facing port of the International Space Station's Harmony module following a command from SpaceX ground controllers.",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Dragon Prepares to Depart Station for Earth Return",
-      "category": "Science",
-      "published": "2026-11-20T16:47:19+00:00",
-      "url": "https://www.nasa.gov/blogs/general-blog/2026/11/20/dragon-prepares-to-depart-station-for-earth-return/",
-      "summary": "The unpiloted SpaceX Dragon spacecraft will undock at approximately 12:05 p.m. EST from the space-facing port of the station’s Harmony module and fire its thrusters to move safely away from the orbital complex.",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Dragon Prepares to Depart Station for Earth Return",
-      "category": "Science",
-      "published": "2026-11-20T16:47:19+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/20/dragon-prepares-to-depart-station-for-earth-return/",
-      "summary": "The unpiloted SpaceX Dragon spacecraft will undock at approximately 12:05 p.m. EST from the space-facing port of the station’s Harmony module and fire its thrusters to move safely away from the orbital complex.",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Honor Awards Ceremony Recognizes Employees at Stennis Space Center",
-      "category": "Other",
-      "published": "2026-11-20T16:27:46+00:00",
-      "url": "https://www.nasa.gov/centers-and-facilities/stennis/honor-awards-ceremony-at-stennis/",
-      "summary": "Employees contributing to NASA’s mission at the agency’s Stennis Space Center near Bay St. Louis, Mississippi, were recognized during the center’s Honor Awards ceremony on Nov. 18. Presenting the awards were Christine Powell, NASA",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Curiosity Mars Rover Collects Samples",
-      "category": "Mars",
-      "published": "2026-11-20T15:53:24+00:00",
-      "url": "https://www.nasa.gov/image-article/nasas-curiosity-mars-rover-collects-samples/",
-      "summary": "This Nov. 16 collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026. Each hole represents a sample collected from rocks on the Martian surface; Curiosity’s drill, located on the end of its robotic",
-      "source": "NASA news"
-    },
-    {
-      "title": "APOD: 2026 November 20 – V-G-R",
-      "category": "Other",
-      "published": "2026-11-20T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/",
-      "summary": "APOD Science APOD APOD: 2026 November… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fasci",
-      "source": "NASA news"
-    },
-    {
-      "title": "The Stormy Southwest Pacific",
-      "category": "Other",
-      "published": "2026-11-20T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
-      "summary": "Tropical Cyclone Xavier launched the basin’s storm season with a bang.",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Arizona Field Investigations Advance Planetary Science",
-      "category": "Science",
-      "published": "2026-11-19T21:18:36+00:00",
-      "url": "https://science.nasa.gov/blogs/planetary-expeditions/2026/11/19/nasa-arizona-field-investigations-advance-planetary-science/",
-      "summary": "To better understand processes shaping Earth, the Moon, Mars, and worlds beyond, NASA’s Goddard Instrument Field Team headed to Flagstaff, Arizona.",
-      "source": "NASA mission blogs"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "Astronaut Installs IROSA",
-    "url": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
-    "published": "2026-12-03T15:41:00+00:00",
+    "title": "Artemis III Crew Inspects Orion",
+    "url": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
+    "published": "2026-12-04T17:21:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 };
