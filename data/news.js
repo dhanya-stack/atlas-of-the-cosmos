@@ -1,16 +1,24 @@
 window.NASA_NEWS = {
-  "updated_at": "2026-12-05T09:25:33+00:00",
+  "updated_at": "2026-12-06T09:05:25+00:00",
   "status": "updated",
   "sources": [
-    "NASA Artemis",
-    "NASA mission blogs",
-    "NASA Space Station",
     "NASA Technology",
+    "NASA mission blogs",
+    "NASA Artemis",
     "NASA news",
+    "NASA Space Station",
     "NASA Artemis missions",
     "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "category": "Science",
+      "published": "2026-12-06T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph o",
+      "source": "NASA news"
+    },
     {
       "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
       "category": "Other",
@@ -802,14 +810,6 @@ window.NASA_NEWS = {
       "url": "https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/",
       "summary": "Awards to small businesses around the country are addressing some of NASA’s most crucial technology needs for exploration of the Moon and Mars while fueling the U.S. space economy. NASA’s Small Business Innovation Research/Small B",
       "source": "NASA news"
-    },
-    {
-      "title": "Dragon Undocks from Station Packed With Science and Cargo",
-      "category": "Science",
-      "published": "2026-11-20T17:08:20+00:00",
-      "url": "https://www.nasa.gov/blogs/general-blog/2026/11/20/dragon-undocks-from-station-packed-with-science-and-cargo/",
-      "summary": "At 12:05 p.m. EST, the unpiloted SpaceX Dragon spacecraft undocked from the space-facing port of the International Space Station's Harmony module following a command from SpaceX ground controllers.",
-      "source": "NASA mission blogs"
     }
   ],
   "feed_success_count": 7,
