@@ -1,16 +1,32 @@
 window.NASA_NEWS = {
-  "updated_at": "2026-12-06T09:05:25+00:00",
+  "updated_at": "2026-12-07T10:07:30+00:00",
   "status": "updated",
   "sources": [
-    "NASA Technology",
     "NASA mission blogs",
     "NASA Artemis",
     "NASA news",
     "NASA Space Station",
     "NASA Artemis missions",
+    "NASA Technology",
     "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "category": "Other",
+      "published": "2026-12-07T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+      "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fas",
+      "source": "NASA news"
+    },
+    {
+      "title": "A Greener Anatahan",
+      "category": "Other",
+      "published": "2026-12-07T05:00:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+      "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "source": "NASA news"
+    },
     {
       "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
       "category": "Science",
@@ -793,22 +809,6 @@ window.NASA_NEWS = {
       "published": "2026-11-21T05:05:00+00:00",
       "url": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/",
       "summary": "APOD Science APOD APOD: 2026 November 21 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Curiosity Spots Drifting Twilight Clouds",
-      "category": "Other",
-      "published": "2026-11-20T22:27:05+00:00",
-      "url": "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/",
-      "summary": "Description NASA’s Curiosity Mars rover captured these drifting clouds on Oct. 31, 2026, the 5,061st Martian day, or sol, of the mission. The rover uses its navigation cameras to capture post-sunset clouds, called twilight clouds,",
-      "source": "NASA news"
-    },
-    {
-      "title": "New NASA Seed Funding Primes Small Businesses for Innovation",
-      "category": "Other",
-      "published": "2026-11-20T20:46:14+00:00",
-      "url": "https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/",
-      "summary": "Awards to small businesses around the country are addressing some of NASA’s most crucial technology needs for exploration of the Moon and Mars while fueling the U.S. space economy. NASA’s Small Business Innovation Research/Small B",
       "source": "NASA news"
     }
   ],
