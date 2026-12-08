@@ -1,16 +1,104 @@
 {
-  "updated_at": "2026-12-07T10:07:30+00:00",
+  "updated_at": "2026-12-08T12:00:17+00:00",
   "status": "updated",
   "sources": [
+    "NASA Space Station",
     "NASA mission blogs",
     "NASA Artemis",
-    "NASA news",
-    "NASA Space Station",
     "NASA Artemis missions",
     "NASA Technology",
-    "NASA Image of the Day"
+    "NASA Image of the Day",
+    "NASA news"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "category": "Science",
+      "published": "2026-12-08T08:16:43+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our f",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Roman Space Telescope First Images Revealed",
+      "category": "Science",
+      "published": "2026-12-07T23:12:16+00:00",
+      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina N",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "category": "Science",
+      "published": "2026-12-07T20:37:09+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our so",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+      "category": "Science",
+      "published": "2026-12-07T20:36:30+00:00",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+      "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+      "category": "Science",
+      "published": "2026-12-07T20:36:13+00:00",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman w",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+      "category": "Science",
+      "published": "2026-12-07T20:34:40+00:00",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+      "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+      "source": "NASA news"
+    },
+    {
+      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+      "category": "Science",
+      "published": "2026-12-07T20:32:40+00:00",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+      "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+      "category": "Science",
+      "published": "2026-12-07T20:31:28+00:00",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+      "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+      "category": "Science",
+      "published": "2026-12-07T20:31:11+00:00",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+      "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to re",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+      "category": "Other",
+      "published": "2026-12-07T20:30:27+00:00",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+      "summary": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
+      "source": "NASA news"
+    },
+    {
+      "title": "Crew Uses Microgravity to Improve Wound and Muscle Treatments",
+      "category": "Space Station",
+      "published": "2026-12-07T19:26:19+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/07/crew-uses-microgravity-to-improve-wound-and-muscle-treatments/",
+      "summary": "Expedition 75 began the week researching wound healing techniques and treatments for muscle conditions in weightlessness to observe biomedical phenomena difficult or impossible to achieve in Earth’s gravity. The International Spac",
+      "source": "NASA mission blogs"
+    },
     {
       "title": "APOD: 2026 December 7 – Deep Andromeda",
       "category": "Other",
@@ -722,103 +810,15 @@
       "url": "https://www.nasa.gov/blogs/spacestation/2026/11/23/advanced-biomedical-research-tops-crew-schedule-aboard-station/",
       "summary": "Sequencing microbe DNA, producing stem cells, and testing blood samples in microgravity were the main research priorities aboard the International Space Station on Monday. The Expedition 75 crew members also explored exercising in",
       "source": "NASA mission blogs"
-    },
-    {
-      "title": "Studying Cancer Cells in Microgravity",
-      "category": "Space Station",
-      "published": "2026-11-23T17:28:37+00:00",
-      "url": "https://www.nasa.gov/image-article/studying-cancer-cells-in-microgravity/",
-      "summary": "This Nov. 19, 2026, image shows gastric microtumors grown within an Encapsulates biochip. The Encapsulate-1 investigation studies patient-derived tumor samples aboard the International Space Station to better understand how cancer",
-      "source": "NASA Space Station"
-    },
-    {
-      "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
-      "category": "Engineering",
-      "published": "2026-11-23T17:23:50+00:00",
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
-      "summary": "NASA is seeking industry partners to develop and test the first nuclear reactor designed to provide electricity on the Moon, a major step toward establishing a sustained human presence on the lunar surface. Lunar Reactor-1 (LR-1) ",
-      "source": "NASA Technology"
-    },
-    {
-      "title": "NASA’s ESCAPADE Captures Parting Images of Earth on Its Way to Mars",
-      "category": "Science",
-      "published": "2026-11-23T16:53:07+00:00",
-      "url": "https://science.nasa.gov/blogs/escapade/2026/11/23/nasas-escapade-captures-parting-images-of-earth-on-its-way-to-mars/",
-      "summary": "After completing a successful powered flyby of Earth, one of NASA’s twin ESCAPADE (Escape and Plasma Acceleration and Dynamics Explorers) spacecraft snapped farewell images of its home planet before heading off to Mars. The ESCAPA",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA+ Documentary Captures Europa Clipper’s Journey Into Deep Space",
-      "category": "Other",
-      "published": "2026-11-23T16:08:23+00:00",
-      "url": "https://www.nasa.gov/missions/europa-clipper/nasa-documentary-captures-europa-clippers-journey-into-deep-space/",
-      "summary": "NASA invites the world behind the scenes to witness the story of Europa Clipper’s journey from a far-off vision to a cutting-edge deep space exploration mission with the release of the agency’s newest documentary, “The Europa Conc",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution",
-      "category": "Science",
-      "published": "2026-11-23T15:00:00+00:00",
-      "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
-      "summary": "NASA’s James Webb Space Telescope has painted a vibrant tapestry of the legendary supernova remnant Cassiopeia A (Cas A). Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and",
-      "source": "NASA news"
-    },
-    {
-      "title": "APOD: 2026 November 23 – The Emergence of Dark Nebula Lynds 1251",
-      "category": "Other",
-      "published": "2026-11-23T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/",
-      "summary": "APOD Science APOD APOD: 2026 November 23 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Laser Focus at the Top of the World",
-      "category": "Other",
-      "published": "2026-11-23T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
-      "summary": "A next-generation geodetic instrument developed by NASA, part of a network that helps measure satellites’ orbits and the planet’s shape, has debuted in Svalbard, Norway.",
-      "source": "NASA news"
-    },
-    {
-      "title": "65 Years of Human Spaceflight at NASA Johnson",
-      "category": "Other",
-      "published": "2026-11-22T19:13:25+00:00",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson/",
-      "summary": "For 65 years, NASA’s Johnson Space Center in Houston has helped shape human spaceflight, from the Gemini missions that demonstrated rendezvous and docking techniques needed for Apollo to the research conducted aboard the Internati",
-      "source": "NASA news"
-    },
-    {
-      "title": "APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno",
-      "category": "Other",
-      "published": "2026-11-22T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/",
-      "summary": "APOD Science APOD APOD: 2026 November 22 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Dragon Returns to Earth Packed With Science and Cargo",
-      "category": "Science",
-      "published": "2026-11-21T22:10:07+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/21/dragon-returns-to-earth-packed-with-science-and-cargo/",
-      "summary": "At 2:03 p.m. PST, the unpiloted SpaceX Dragon spacecraft splashed down in the Pacific Ocean near Los Angeles, completing NASA's 35th SpaceX commercial resupply services mission to the International Space Station.",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "APOD: 2026 November 21 – Voyager’s Neptune",
-      "category": "Other",
-      "published": "2026-11-21T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/",
-      "summary": "APOD Science APOD APOD: 2026 November 21 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
-      "source": "NASA news"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "Artemis III Crew Inspects Orion",
-    "url": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
-    "published": "2026-12-04T17:21:00+00:00",
+    "title": "NASA's Roman Space Telescope First Images Revealed",
+    "url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
+    "published": "2026-12-07T23:13:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 }
