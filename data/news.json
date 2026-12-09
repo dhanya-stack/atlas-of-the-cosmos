@@ -1,16 +1,136 @@
 {
-  "updated_at": "2026-12-08T12:00:17+00:00",
+  "updated_at": "2026-12-09T13:06:34+00:00",
   "status": "updated",
   "sources": [
-    "NASA Space Station",
-    "NASA mission blogs",
     "NASA Artemis",
     "NASA Artemis missions",
+    "NASA news",
+    "NASA Space Station",
     "NASA Technology",
     "NASA Image of the Day",
-    "NASA news"
+    "NASA mission blogs"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "category": "Science",
+      "published": "2026-12-09T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Hunting for Hidden Fires in the Amazon",
+      "category": "Other",
+      "published": "2026-12-09T05:01:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+      "source": "NASA news"
+    },
+    {
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "category": "Mars",
+      "published": "2026-12-09T02:03:37+00:00",
+      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigat",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "category": "Artemis",
+      "published": "2026-12-08T22:09:10+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. N",
+      "source": "NASA Artemis missions"
+    },
+    {
+      "title": "December 2026 Satellite Puzzler",
+      "category": "Other",
+      "published": "2026-12-08T22:08:54+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+      "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "category": "Science",
+      "published": "2026-12-08T21:00:31+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements o",
+      "source": "NASA news"
+    },
+    {
+      "title": "Wound Healing and Lunar Construction Studies Top Research Schedule",
+      "category": "Other",
+      "published": "2026-12-08T20:41:30+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/",
+      "summary": "Research operations exploring wound healing techniques and lunar habitat construction topped the schedule aboard the International Space Station on Tuesday. The Expedition 75 residents also wore virtual reality goggles and blood p",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "category": "Mars",
+      "published": "2026-12-08T18:04:11+00:00",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside abov",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "category": "Science",
+      "published": "2026-12-08T18:00:51+00:00",
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+      "category": "Mars",
+      "published": "2026-12-08T17:50:34+00:00",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Mart",
+      "source": "NASA news"
+    },
+    {
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "category": "Mars",
+      "published": "2026-12-08T17:49:50+00:00",
+      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+      "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topograph",
+      "source": "NASA news"
+    },
+    {
+      "title": "Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids",
+      "category": "Other",
+      "published": "2026-12-08T17:19:15+00:00",
+      "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+      "summary": "Some meteor showers ask a lot from skywatchers: a pre-dawn alarm, a drive out past the last streetlight, competing with an intrusive Moon. The Geminids are more generous. They get going early, they run until dawn, and all you need",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA’s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science",
+      "category": "Mars",
+      "published": "2026-12-08T17:05:20+00:00",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
+      "summary": "NASA engineers are continuing to work on separate technical issues that paused science operations aboard the agency’s 2001 Mars Odyssey orbiter and Perseverance Mars rover. The Odyssey orbiter has come to the end of its mission, w",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA Helps Study Fire Risk to Africa’s Largest Rainforest",
+      "category": "Other",
+      "published": "2026-12-08T16:23:51+00:00",
+      "url": "https://science.nasa.gov/blogs/science-news/2026/12/08/nasa-helps-study-fire-risk-to-africas-largest-rainforest/",
+      "summary": "A NASA-supported study explores the growing risk of fire in Africa’s Congo Basin and how Earth observations could help scientists better understand and track that threat.",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Into (and High Above) the Ever-Changing Woods",
+      "category": "Other",
+      "published": "2026-12-08T15:56:22+00:00",
+      "url": "https://science.nasa.gov/blogs/notes-from-the-field/2026/12/08/into-and-high-above-the-ever-changing-woods/",
+      "summary": "Researchers in Quebec’s Foret Montmorency work to supporting a NASA airborne campaign.",
+      "source": "NASA mission blogs"
+    },
     {
       "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
       "category": "Science",
@@ -690,126 +810,6 @@
       "url": "https://www.nasa.gov/nasa/nasa-content-coming-to-big-screen-at-greenbelt-maryland-cinema/",
       "summary": "NASA announced Monday that NASA+ content has found its first theatrical home at The Greenbelt Cinema in Greenbelt, Maryland, expanding the agency’s reach across major viewing platforms and bringing space even closer to home. “The ",
       "source": "NASA news"
-    },
-    {
-      "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
-      "category": "Other",
-      "published": "2026-11-24T21:04:32+00:00",
-      "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
-      "summary": "NASA completed a major review for Space Reactor-1 (SR-1) Freedom and locked in key elements of the spacecraft, which is targeted to launch in 2028 and demonstrate nuclear electric propulsion in deep space for the first time. Exper",
-      "source": "NASA news"
-    },
-    {
-      "title": "Amateur Astronomer? Be a Kilonova Catcher!",
-      "category": "Other",
-      "published": "2026-11-24T19:19:52+00:00",
-      "url": "https://science.nasa.gov/get-involved/citizen-science/amateur-astronomer-be-a-kilonova-catcher/",
-      "summary": "Neutron stars are the ultra-dense, city-sized leftovers of dead stars. When they collide, they can release a brief flash of light called a kilonova. These immensely powerful events forge much of the universe’s gold, platinum and o",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Northrop Grumman CRS-25 Mission Overview",
-      "category": "Space Station",
-      "published": "2026-11-24T19:09:16+00:00",
-      "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
-      "summary": "NASA’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25, will deliver about 11,000 pounds of science and supplies to the International Space Station. The mission will be the third flight of the ",
-      "source": "NASA Space Station"
-    },
-    {
-      "title": "AGU Hyperwall Schedule",
-      "category": "Other",
-      "published": "2026-11-24T18:55:42+00:00",
-      "url": "https://science.nasa.gov/earth/agu-hyperwall-schedule/",
-      "summary": "American Geophysical Union (AGU) 2026 Join NASA in the Exhibit Hall (Booth #525) for Hyperwall Storytelling by NASA experts. Full Hyperwall Agenda below. TUESDAY, NOVEMBER 17 10:30 AMHigh Resolution Hydrology Simulations and Agent",
-      "source": "NASA news"
-    },
-    {
-      "title": "Webb Reveals New Details in Supernova Remnant",
-      "category": "Science",
-      "published": "2026-11-24T16:51:27+00:00",
-      "url": "https://www.nasa.gov/image-article/webb-reveals-new-details-in-supernova-remnant/",
-      "summary": "NASA’s James Webb Space Telescope reveals the hot dust that makes up Cassiopeia A (Cas A) in this high-resolution, mid-infrared image released on Nov. 23, 2026. Remnants like these are the clouds of gas and dust that remain follow",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes",
-      "category": "Other",
-      "published": "2026-11-24T15:44:38+00:00",
-      "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/",
-      "summary": "Science instruments for NASA’s Dragonfly are starting to arrive at the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, where the car-sized rotorcraft is coming together for its mission to explore Saturn’s large",
-      "source": "NASA news"
-    },
-    {
-      "title": "Crew Awaits Thanksgiving Day Delivery as Another Cargo Craft Nears Launch",
-      "category": "Other",
-      "published": "2026-11-24T15:05:29+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/",
-      "summary": "A Progress 97 cargo spacecraft from Roscosmos is orbiting Earth and on its way to resupply the Expedition 75 crew aboard the International Space Station after launching at 5:17 a.m. EST today from Kazakhstan. Filled with about thr",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Hubble’s New View of NGC 4394 Raises the Bar",
-      "category": "Science",
-      "published": "2026-11-24T13:58:28+00:00",
-      "url": "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
-      "summary": "The brilliant galaxy NGC 4394 with its distinct galactic bar takes center stage in this Hubble Space Telescope image",
-      "source": "NASA news"
-    },
-    {
-      "title": "Progress Cargo Craft Lifts Off to Resupply Expedition 75 Crew",
-      "category": "Space Station",
-      "published": "2026-11-24T10:34:45+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/24/progress-cargo-craft-lifts-off-to-resupply-expedition-75-crew/",
-      "summary": "The unpiloted Roscosmos Progress 97 spacecraft is safely in orbit and on its way to the International Space Station after launching at 5:17 a.m. EST (3:17 p.m. Baikonur time) on a Soyuz rocket from the Baikonur Cosmodrome in Kazak",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Progress Cargo Craft Counts Down to Launch from Kazakhstan",
-      "category": "Other",
-      "published": "2026-11-24T09:41:47+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/24/progress-cargo-craft-counts-down-to-launch-from-kazakhstan/",
-      "summary": "NASA will provide live coverage of the launch and docking of a Roscosmos cargo spacecraft carrying about three tons of food, fuel, and supplies for the crew aboard the International Space Station.",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "APOD: 2026 November 24 – Galaxies Battle in the NGC 7771 Group",
-      "category": "Science",
-      "published": "2026-11-24T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-24-galaxies-battle-in-the-ngc-7771-group/",
-      "summary": "APOD Science APOD APOD: 2026 November 24 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Eruption Extends Iwo Jima’s Beach",
-      "category": "Other",
-      "published": "2026-11-24T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
-      "summary": "A volcanic eruption just off the southeast shore of the Pacific island has reshaped the coast, but it’s unclear how long the new land will survive.",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Awards Contract for NOAA’s Near Earth Orbit Network Program",
-      "category": "Science",
-      "published": "2026-11-23T21:10:03+00:00",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contract-for-noaas-near-earth-orbit-network-program/",
-      "summary": "NASA, on behalf of the National Oceanic and Atmospheric Administration (NOAA), has awarded a contract to Northrop Grumman Systems Corporation for the Sounder for Microwave-Based Applications (SMBA) instruments on NOAA’s Near Earth",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Officially Takes Ownership of X-59 Supersonic Aircraft",
-      "category": "Other",
-      "published": "2026-11-23T21:05:34+00:00",
-      "url": "https://www.nasa.gov/blogs/quesst/2026/11/23/nasa-officially-takes-ownership-of-x-59-supersonic-aircraft/",
-      "summary": "NASA’s X-59 reached a new milestone Nov. 18, when the agency officially took ownership of the quiet supersonic research aircraft from contractor Lockheed Martin Skunk Works. NASA selected Lockheed Martin to collaborate on the desi",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Advanced Biomedical Research Tops Crew Schedule Aboard Station",
-      "category": "Other",
-      "published": "2026-11-23T18:18:17+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/23/advanced-biomedical-research-tops-crew-schedule-aboard-station/",
-      "summary": "Sequencing microbe DNA, producing stem cells, and testing blood samples in microgravity were the main research priorities aboard the International Space Station on Monday. The Expedition 75 crew members also explored exercising in",
-      "source": "NASA mission blogs"
     }
   ],
   "feed_success_count": 7,
