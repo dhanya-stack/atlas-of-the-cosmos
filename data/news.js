@@ -1,16 +1,128 @@
 window.NASA_NEWS = {
-  "updated_at": "2026-12-09T13:06:34+00:00",
+  "updated_at": "2026-12-10T15:37:02+00:00",
   "status": "updated",
   "sources": [
+    "NASA Technology",
     "NASA Artemis",
     "NASA Artemis missions",
-    "NASA news",
     "NASA Space Station",
-    "NASA Technology",
+    "NASA news",
     "NASA Image of the Day",
     "NASA mission blogs"
   ],
   "articles": [
+    {
+      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+      "category": "Engineering",
+      "published": "2026-12-10T14:40:16+00:00",
+      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+      "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrat",
+      "source": "NASA news"
+    },
+    {
+      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+      "category": "Other",
+      "published": "2026-12-10T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+      "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
+      "source": "NASA news"
+    },
+    {
+      "title": "A Wet Turnaround for the Four Corners",
+      "category": "Other",
+      "published": "2026-12-10T05:01:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+      "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+      "category": "Science",
+      "published": "2026-12-09T23:16:19+00:00",
+      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+      "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Pi",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "category": "Engineering",
+      "published": "2026-12-09T21:58:09+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+      "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deli",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "category": "Science",
+      "published": "2026-12-09T20:41:16+00:00",
+      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+      "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+      "source": "NASA news"
+    },
+    {
+      "title": "Space Health, Cancer Treatments, Lunar Construction Top Research Schedule",
+      "category": "Other",
+      "published": "2026-12-09T20:34:54+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/",
+      "summary": "Expedition 75 took advantage of microgravity to study advanced health monitoring, cancer treatments, and lunar construction techniques on Wednesday to promote innovation on and off the Earth.",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "category": "Artemis",
+      "published": "2026-12-09T19:47:42+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+      "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch p",
+      "source": "NASA Artemis missions"
+    },
+    {
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "category": "Science",
+      "published": "2026-12-09T19:46:11+00:00",
+      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear t",
+      "source": "NASA news"
+    },
+    {
+      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+      "category": "Other",
+      "published": "2026-12-09T19:26:45+00:00",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+      "summary": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry part",
+      "source": "NASA news"
+    },
+    {
+      "title": "A Colorful View from the International Space Station",
+      "category": "Space Station",
+      "published": "2026-12-09T18:50:48+00:00",
+      "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+      "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space statio",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Parker Solar Probe Marks 30th Solar Encounter",
+      "category": "Science",
+      "published": "2026-12-09T17:01:29+00:00",
+      "url": "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/",
+      "summary": "On Dec. 1, NASA’s Parker Solar Probe completed its 30th close approach to the Sun. The spacecraft checked in with flight controllers at the Johns Hopkins Applied Physics Laboratory, where Parker Solar Probe was also designed and b",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Nature’s 10: Ten People Who Shaped Science in 2026",
+      "category": "Science",
+      "published": "2026-12-09T15:50:24+00:00",
+      "url": "https://science.nasa.gov/blogs/honors/2026/12/09/natures-10-ten-people-who-shaped-science-in-2026/",
+      "summary": "Award: Nature’s 10 annually recognizes ten people who shaped science in the preceding year. Awarded to: Kelsey Young, Artemis II lunar science lead, NASA’s Goddard Space Flight Center in Greenbelt, Maryland. Young works on the int",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
+      "category": "Other",
+      "published": "2026-12-09T15:38:28+00:00",
+      "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
+      "summary": "NASA’s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon payload passed its readiness review ahead of a multiday flight from the South Pole as part of the agency’s Long-Duration Balloon campaign that began Nov 1. Th",
+      "source": "NASA mission blogs"
+    },
     {
       "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
       "category": "Science",
@@ -698,127 +810,15 @@ window.NASA_NEWS = {
       "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
       "summary": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
       "source": "NASA news"
-    },
-    {
-      "title": "Progress Cargo Craft Docks to Station on Thanksgiving Day",
-      "category": "Other",
-      "published": "2026-11-26T12:19:44+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/",
-      "summary": "The Roscosmos Progress 97 spacecraft docked to the Earth-facing port of the International Space Station’s Rassvet module at 7:08 a.m. EST Thursday.",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Progress Cargo Craft Approaching Station With Space Delivery",
-      "category": "Other",
-      "published": "2026-11-26T11:32:37+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-approaching-station-with-space-delivery/",
-      "summary": "NASA is streaming live rendezvous and docking coverage as the Roscosmos Progress 97 cargo spacecraft makes its way to the International Space Station. Watch online at: https://www.nasa.gov/live The unpiloted spacecraft remains on ",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
-      "category": "Other",
-      "published": "2026-11-26T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-      "summary": "APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Seeking Refuge on Resolution Island",
-      "category": "Other",
-      "published": "2026-11-26T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-      "summary": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-      "category": "Other",
-      "published": "2026-11-25T19:06:56+00:00",
-      "url": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-      "summary": "How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Deve",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Eyes Crop Candidates for Future Menus",
-      "category": "Space Station",
-      "published": "2026-11-25T17:53:42+00:00",
-      "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
-      "summary": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, s",
-      "source": "NASA Space Station"
-    },
-    {
-      "title": "Childhood, Career Come Full Circle for Budget Analyst at NASA Goddard",
-      "category": "Other",
-      "published": "2026-11-25T16:47:29+00:00",
-      "url": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard/",
-      "summary": "Conversations about NASA were the norm around the dinner table during Ashley Knight’s childhood. Her parents worked at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, and discussions about happenings at the agency conti",
-      "source": "NASA news"
-    },
-    {
-      "title": "Eye of the Sahara",
-      "category": "Other",
-      "published": "2026-11-25T16:21:04+00:00",
-      "url": "https://www.nasa.gov/image-article/eye-of-the-sahara/",
-      "summary": "The Richat Structure, also known as the “Eye of the Sahara,” is seen from the International Space Station as it orbited above on Nov. 14, 2026. It is an eroded geological dome about 100 million years old created by igneous activit",
-      "source": "NASA news"
-    },
-    {
-      "title": "Crew Works Biomedical Research Day Before Thanksgiving Space Delivery",
-      "category": "Other",
-      "published": "2026-11-25T16:17:32+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/25/crew-works-biomedical-research-day-before-thanksgiving-space-delivery/",
-      "summary": "Advanced biomedical research with ultrasound scans and blood pressure checks topped the research schedule aboard the International Space Station on Wednesday. Expedition 75 is also preparing for a cargo mission arriving on Thanksg",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon",
-      "category": "Science",
-      "published": "2026-11-25T16:00:28+00:00",
-      "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
-      "summary": "Lee esta historia en español aquí. NASA’s Europa Clipper will soon swing past Earth before making a yearslong beeline for Jupiter, where the orbiter will probe whether the ocean beneath its moon Europa’s icy shell has the ingredie",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA’s Hubble Views Ocean of Stars in Groundwork for Roman",
-      "category": "Science",
-      "published": "2026-11-25T14:56:54+00:00",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/",
-      "summary": "These Hubble observations are part of a survey that will help researchers better interpret upcoming Nancy Grace Roman Space Telescope observations as they seek to characterize the stars and search for exoplanets in this busy regio",
-      "source": "NASA news"
-    },
-    {
-      "title": "APOD: 2026 November 25 – SPHEREx Seeing Through Dust",
-      "category": "Other",
-      "published": "2026-11-25T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-25-spherex-seeing-through-dust/",
-      "summary": "APOD Science APOD APOD: 2026 November 25 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Georgia’s Pecan Belt",
-      "category": "Other",
-      "published": "2026-11-25T05:00:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/georgias-pecan-belt/",
-      "summary": "Since an early-1900s planting boom, orchards along the Flint River in southwest Georgia have become a center of U.S. pecan production.",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA+ Content Coming to Big Screen at Greenbelt, Maryland Cinema",
-      "category": "Other",
-      "published": "2026-11-24T21:14:36+00:00",
-      "url": "https://www.nasa.gov/nasa/nasa-content-coming-to-big-screen-at-greenbelt-maryland-cinema/",
-      "summary": "NASA announced Monday that NASA+ content has found its first theatrical home at The Greenbelt Cinema in Greenbelt, Maryland, expanding the agency’s reach across major viewing platforms and bringing space even closer to home. “The ",
-      "source": "NASA news"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "NASA's Roman Space Telescope First Images Revealed",
-    "url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
-    "published": "2026-12-07T23:13:00+00:00",
+    "title": "A Colorful View from the International Space Station",
+    "url": "https://www.nasa.gov/image-detail/iss075e0292191/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
+    "published": "2026-12-09T18:52:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 };
