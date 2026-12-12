@@ -1,16 +1,128 @@
 {
-  "updated_at": "2026-12-11T16:45:47+00:00",
+  "updated_at": "2026-12-12T15:47:04+00:00",
   "status": "updated",
   "sources": [
     "NASA Artemis",
     "NASA Space Station",
     "NASA Artemis missions",
     "NASA Technology",
+    "NASA news",
     "NASA Image of the Day",
-    "NASA mission blogs",
-    "NASA news"
+    "NASA mission blogs"
   ],
   "articles": [
+    {
+      "title": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
+      "category": "Artemis",
+      "published": "2026-12-12T15:02:31+00:00",
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
+      "summary": "To help advance NASA’s crewed return to the Moon’s surface in 2028, the agency announced Dec. 12 it is working with Northrop Grumman to develop a kick stage to provide additional propulsion and maneuvering capability for its Artem",
+      "source": "NASA Artemis"
+    },
+    {
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "category": "Other",
+      "published": "2026-12-12T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Historical Wind Tunnel Gallery",
+      "category": "Other",
+      "published": "2026-12-11T19:22:28+00:00",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA.",
+      "source": "NASA news"
+    },
+    {
+      "title": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health",
+      "category": "Other",
+      "published": "2026-12-11T18:47:19+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/",
+      "summary": "Muscle health, stem cells, and biocontamination were the primary research objectives aboard the International Space Station at the end of the week. The Expedition 75 crew members also conducted a muscle endurance test and organize",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA’s Roman Completes Orbital Insertion Burn, Arrives at L2",
+      "category": "Other",
+      "published": "2026-12-11T18:19:04+00:00",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+      "summary": "NASA’s Nancy Grace Roman Space Telescope has officially arrived at its operational orbit around the second Sun-Earth Lagrange point (L2).",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA’s Perseverance Returns to Normal Radio Operations",
+      "category": "Mars",
+      "published": "2026-12-11T18:00:08+00:00",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/",
+      "summary": "After resuming use of its primary UHF radio, NASA’s Perseverance Mars rover now is planning new science activities. Perseverance’s science operations were paused when its primary UHF radio, which sends data to Mars orbiters to rel",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Basic Object Motion",
+      "category": "Other",
+      "published": "2026-12-11T17:05:34+00:00",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes locat",
+      "source": "NASA news"
+    },
+    {
+      "title": "Motion of Free Falling Object",
+      "category": "Other",
+      "published": "2026-12-11T17:04:57+00:00",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object th",
+      "source": "NASA news"
+    },
+    {
+      "title": "Free Fall without Air Resistance",
+      "category": "Other",
+      "published": "2026-12-11T17:04:40+00:00",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The we",
+      "source": "NASA news"
+    },
+    {
+      "title": "Falling Object with Air Resistance",
+      "category": "Other",
+      "published": "2026-12-11T17:04:24+00:00",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Aircraft Motion – Newton’s first law",
+      "category": "Other",
+      "published": "2026-12-11T17:03:30+00:00",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law st",
+      "source": "NASA news"
+    },
+    {
+      "title": "Aircraft Translations",
+      "category": "Other",
+      "published": "2026-12-11T17:03:11+00:00",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Airplane Parts and Function",
+      "category": "Other",
+      "published": "2026-12-11T17:02:03+00:00",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Fuselage",
+      "category": "Other",
+      "published": "2026-12-11T17:01:46+00:00",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the missi",
+      "source": "NASA news"
+    },
     {
       "title": "Paper Airplane Plans",
       "category": "Other",
@@ -698,118 +810,6 @@
       "url": "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
       "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 3-18, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or li",
       "source": "NASA mission blogs"
-    },
-    {
-      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-      "category": "Other",
-      "published": "2026-12-02T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-      "summary": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of o",
-      "source": "NASA news"
-    },
-    {
-      "title": "Shades of Autumn and Winter in Japan",
-      "category": "Other",
-      "published": "2026-12-02T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-      "summary": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Eyes software: November release notes",
-      "category": "Other",
-      "published": "2026-12-02T00:20:03+00:00",
-      "url": "https://science.nasa.gov/blogs/eyes/2026/12/01/nasas-eyes-software-november-release-notes/",
-      "summary": "A new version of Eyes on the Solar System was released on November 11, 2026, containing two new features and three new spacecraft. The biggest event was the celebration of Voyager 1 reaching a distance milestone of one light-day a",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Launches Foundation Model to Support Medical Research",
-      "category": "Other",
-      "published": "2026-12-01T20:00:48+00:00",
-      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-      "source": "NASA news"
-    },
-    {
-      "title": "Something Old, Something New, Something Borrowed, Something Hyperspectral",
-      "category": "Other",
-      "published": "2026-12-01T17:00:42+00:00",
-      "url": "https://science.nasa.gov/blogs/notes-from-the-field/2026/12/01/something-old-something-new-something-borrowed-something-hyperspectral/",
-      "summary": "The NASA PACE Validation Science Team partnered with long-running monitoring programs in the North Pacific",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-      "category": "Other",
-      "published": "2026-12-01T17:00:05+00:00",
-      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-      "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound fo",
-      "source": "NASA news"
-    },
-    {
-      "title": "Hubble Spots Sea of Stars",
-      "category": "Science",
-      "published": "2026-12-01T16:13:32+00:00",
-      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-      "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical",
-      "source": "NASA news"
-    },
-    {
-      "title": "Cygnus XL Installed on Station for Cargo Operations",
-      "category": "Other",
-      "published": "2026-12-01T10:51:23+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
-      "summary": "Northrop Grumman's Cygnus XL cargo spacecraft was installed on the Earth-facing port of the Unity module at 5:37 a.m. EST today completing its two-day journey to the International Space Station. The Cygnus XL was captured with Can",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Cygnus XL Cargo Craft Captured with Robotic Arm",
-      "category": "Engineering",
-      "published": "2026-12-01T08:04:49+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
-      "summary": "At 2:54 a.m. EST, NASA astronaut Jessica Watkins, with assistance from NASA astronaut Luke Delaney, captured Northrop Grumman's Cygnus XL spacecraft using the International Space Station's Canadarm2 robotic arm.",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Cygnus XL Cargo Craft Approaching Station for Robotic Capture",
-      "category": "Engineering",
-      "published": "2026-12-01T06:11:41+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
-      "summary": "At approximately 2:35 a.m. EST, NASA astronauts Jessica Watkins and Luke Delaney will capture the Cygnus XL spacecraft using the International Space Station's Canadarm2 robotic arm.",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-      "category": "Science",
-      "published": "2026-12-01T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-      "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our f",
-      "source": "NASA news"
-    },
-    {
-      "title": "Nor’easter Churns Atlantic Waters",
-      "category": "Other",
-      "published": "2026-12-01T05:00:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
-      "summary": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
-      "source": "NASA news"
-    },
-    {
-      "title": "Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks",
-      "category": "Other",
-      "published": "2026-11-30T16:41:50+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/",
-      "summary": "Expedition 75 is in final preparations waiting for the arrival of Northrop Grumman’s Cygnus XL cargo spacecraft planned for early Tuesday. Research remained in full swing aboard the International Space Station as the orbital resid",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Hubble Studies Galaxy Similar to Milky Way",
-      "category": "Science",
-      "published": "2026-11-30T16:16:57+00:00",
-      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-      "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely rese",
-      "source": "NASA news"
     }
   ],
   "feed_success_count": 7,
