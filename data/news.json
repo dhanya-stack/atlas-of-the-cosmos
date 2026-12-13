@@ -1,16 +1,24 @@
 {
-  "updated_at": "2026-12-12T15:47:04+00:00",
+  "updated_at": "2026-12-13T14:41:30+00:00",
   "status": "updated",
   "sources": [
+    "NASA Artemis missions",
     "NASA Artemis",
     "NASA Space Station",
-    "NASA Artemis missions",
     "NASA Technology",
     "NASA news",
     "NASA Image of the Day",
     "NASA mission blogs"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "category": "Science",
+      "published": "2026-12-13T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
+      "source": "NASA news"
+    },
     {
       "title": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
       "category": "Artemis",
@@ -800,14 +808,6 @@
       "category": "Other",
       "published": "2026-12-02T15:45:00+00:00",
       "url": "https://www.nasa.gov/blogs/general-blog/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
-      "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 3-18, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or li",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Wallops to Support December Sounding Rocket Launch",
-      "category": "Other",
-      "published": "2026-12-02T15:45:00+00:00",
-      "url": "https://www.nasa.gov/blogs/wallops/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
       "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 3-18, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or li",
       "source": "NASA mission blogs"
     }
