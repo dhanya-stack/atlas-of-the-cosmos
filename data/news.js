@@ -1,16 +1,112 @@
 window.NASA_NEWS = {
-  "updated_at": "2026-12-14T15:58:22+00:00",
+  "updated_at": "2026-12-15T20:35:36+00:00",
   "status": "updated",
   "sources": [
     "NASA mission blogs",
-    "NASA Artemis missions",
     "NASA Artemis",
-    "NASA Technology",
     "NASA Space Station",
-    "NASA Image of the Day",
-    "NASA news"
+    "NASA news",
+    "NASA Artemis missions",
+    "NASA Technology",
+    "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "NASA’s MUSE Targets Late 2027 Launch, Assembles Key Instruments",
+      "category": "Other",
+      "published": "2026-12-15T18:43:15+00:00",
+      "url": "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/",
+      "summary": "NASA is targeting no earlier than late 2027 for the launch of the agency’s MUSE (Multi-slit Solar Explorer) mission. The team recently completed a major development milestone by assembling the spacecraft’s instruments and successf",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "category": "Space Station",
+      "published": "2026-12-15T18:21:41+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "summary": "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. Port rel",
+      "source": "NASA Space Station"
+    },
+    {
+      "title": "Great Egret at NASA Kennedy",
+      "category": "Other",
+      "published": "2026-12-15T16:32:13+00:00",
+      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy e",
+      "source": "NASA news"
+    },
+    {
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "category": "Science",
+      "published": "2026-12-15T14:49:30+00:00",
+      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "category": "Science",
+      "published": "2026-12-15T13:25:33+00:00",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+      "source": "NASA news"
+    },
+    {
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "category": "Other",
+      "published": "2026-12-15T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Many Shades of Lake Magadi",
+      "category": "Other",
+      "published": "2026-12-15T05:01:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "source": "NASA news"
+    },
+    {
+      "title": "Biotechnology, Spacewalk Gear Start the Week for Expedition 75",
+      "category": "Engineering",
+      "published": "2026-12-14T23:09:06+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/14/biotechnology-spacewalk-gear-start-the-week-for-expedition-75/",
+      "summary": "Expedition 75 began the week continuing a busy slate of biotechnology research and configuring a variety of NASA and Roscosmos spacewalking hardware. The orbital residents also kept up the maintenance of scientific equipment and l",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "category": "Science",
+      "published": "2026-12-14T21:57:22+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an e",
+      "source": "NASA Space Station"
+    },
+    {
+      "title": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
+      "category": "Science",
+      "published": "2026-12-14T20:16:19+00:00",
+      "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/",
+      "summary": "The United Launch Alliance Atlas V rocket that will launch NASA’s Boeing Starliner-1 mission started stacking operations on Saturday inside the Vertical Integration Facility at Space Launch Complex 41 at Cape Canaveral Space Force",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Cyclones Spinning in Opposite Directions",
+      "category": "Other",
+      "published": "2026-12-14T19:08:48+00:00",
+      "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north o",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Mission to Study Ice Clouds Undergoes Integration",
+      "category": "Other",
+      "published": "2026-12-14T16:00:00+00:00",
+      "url": "https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/",
+      "summary": "They’re small but they’re mighty. Two satellites the size of microwaves are gearing up to observe high-altitude clouds made up of frozen crystals in Earth’s atmosphere. Together, these satellites make up NASA’s PolSIR (Polarized S",
+      "source": "NASA mission blogs"
+    },
     {
       "title": "NASA Data to Discovery Challenge",
       "category": "Other",
@@ -714,111 +810,15 @@ window.NASA_NEWS = {
       "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
       "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has",
       "source": "NASA news"
-    },
-    {
-      "title": "Team Investigates Communication Issue with NASA’s EZIE Mission",
-      "category": "Other",
-      "published": "2026-12-03T21:03:28+00:00",
-      "url": "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/",
-      "summary": "NASA is working to establish communication with one of its three EZIE (Electrojet Zeeman Imaging Explorer) spacecraft, which stopped communicating with ground stations in early October. Team members believe the spacecraft is in sa",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-      "category": "Other",
-      "published": "2026-12-03T19:27:00+00:00",
-      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-      "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-      "source": "NASA news"
-    },
-    {
-      "title": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights",
-      "category": "Other",
-      "published": "2026-12-03T19:00:01+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
-      "summary": "The Expedition 75 crew members have begun new medicine experiments recently delivered aboard a U.S. cargo spacecraft to advance human health. Meanwhile, the International Space Station residents are also keeping up Earth observati",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "category": "Other",
-      "published": "2026-12-03T18:00:00+00:00",
-      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-      "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push t",
-      "source": "NASA news"
-    },
-    {
-      "title": "I Am Artemis: Patricia Ortiz",
-      "category": "Artemis",
-      "published": "2026-12-03T17:00:00+00:00",
-      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-      "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric ent",
-      "source": "NASA Artemis missions"
-    },
-    {
-      "title": "Astronaut Installs IROSA",
-      "category": "Space Station",
-      "published": "2026-12-03T15:40:36+00:00",
-      "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-      "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases t",
-      "source": "NASA Space Station"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-      "category": "Science",
-      "published": "2026-12-03T07:56:43+00:00",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-      "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American collea",
-      "source": "NASA news"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-      "category": "Other",
-      "published": "2026-12-03T07:12:31+00:00",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-      "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped b",
-      "source": "NASA news"
-    },
-    {
-      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-      "category": "Other",
-      "published": "2026-12-03T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-      "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of o",
-      "source": "NASA news"
-    },
-    {
-      "title": "America’s First Homestead Claim",
-      "category": "Other",
-      "published": "2026-12-03T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-      "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-      "source": "NASA news"
-    },
-    {
-      "title": "Tons of New Science and Supplies Unpacked and Activated Aboard Station",
-      "category": "Science",
-      "published": "2026-12-02T20:39:32+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/",
-      "summary": "Two new cargo spacecraft arrived at the International Space Station within one week of each other replenishing the Expedition 75 crew with nearly nine tons of science and supplies. The seven orbital residents have been busy since ",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-      "category": "Space Station",
-      "published": "2026-12-02T20:22:56+00:00",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-      "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. ",
-      "source": "NASA Space Station"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "Close Black Hole Pair Confirmed by Chandra",
-    "url": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg",
-    "published": "2026-12-11T15:18:00+00:00",
+    "title": "Great Egret at NASA Kennedy",
+    "url": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
+    "published": "2026-12-15T16:33:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 };
