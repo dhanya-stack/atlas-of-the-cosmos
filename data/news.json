@@ -1,16 +1,48 @@
 {
-  "updated_at": "2026-12-15T20:35:36+00:00",
+  "updated_at": "2026-12-16T12:39:56+00:00",
   "status": "updated",
   "sources": [
     "NASA mission blogs",
     "NASA Artemis",
     "NASA Space Station",
-    "NASA news",
     "NASA Artemis missions",
     "NASA Technology",
+    "NASA news",
     "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+      "category": "Other",
+      "published": "2026-12-16T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+      "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "category": "Other",
+      "published": "2026-12-16T05:01:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+      "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+      "source": "NASA news"
+    },
+    {
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "category": "Other",
+      "published": "2026-12-16T00:30:35+00:00",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+      "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Inter",
+      "source": "NASA news"
+    },
+    {
+      "title": "Cosmic Particle Detector, Spacesuits Keep Station Crew Focused",
+      "category": "Other",
+      "published": "2026-12-15T20:53:43+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/",
+      "summary": "A cosmic particle detector installed on the International Space Station and spacesuit maintenance were the focus for the Expedition 75 crew on Tuesday. The orbital residents also treated muscle cell samples and set up lightning im",
+      "source": "NASA mission blogs"
+    },
     {
       "title": "NASA’s MUSE Targets Late 2027 Launch, Assembles Key Instruments",
       "category": "Other",
@@ -777,38 +809,6 @@
       "published": "2026-12-04T05:05:00+00:00",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
       "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our f",
-      "source": "NASA news"
-    },
-    {
-      "title": "Major Storm Soaks Southern California",
-      "category": "Other",
-      "published": "2026-12-04T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-      "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Europa Clipper Successfully Completes Earth Gravity Assist",
-      "category": "Science",
-      "published": "2026-12-04T00:28:26+00:00",
-      "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
-      "summary": "At 3:14 p.m. EST on Tuesday, Dec. 3, NASA’s Europa Clipper swung by Earth at an altitude of only 2,006 miles (3,228 kilometers). The spacecraft is in good shape, operating normally, and on track for Jupiter’s moon Europa, where it",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA X-59 Explainer: Science Behind X-59’s Quiet Supersonic Shape",
-      "category": "Science",
-      "published": "2026-12-03T23:22:57+00:00",
-      "url": "https://www.nasa.gov/blogs/quesst/2026/12/03/nasa-x-59-explainer-science-behind-x-59s-quiet-supersonic-shape/",
-      "summary": "One thing about NASA’s X-59 is immediately obvious — it does not look like most airplanes. Long and thin, the X-59 cuts a distinctive, dart-like profile. Those features aren’t simply for appearance. The X-59 was built to fly faste",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "category": "Other",
-      "published": "2026-12-03T21:14:28+00:00",
-      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has",
       "source": "NASA news"
     }
   ],
