@@ -1,16 +1,112 @@
 {
-  "updated_at": "2026-12-16T12:39:56+00:00",
+  "updated_at": "2026-12-17T07:29:54+00:00",
   "status": "updated",
   "sources": [
     "NASA mission blogs",
     "NASA Artemis",
     "NASA Space Station",
     "NASA Artemis missions",
-    "NASA Technology",
     "NASA news",
+    "NASA Technology",
     "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+      "category": "Other",
+      "published": "2026-12-17T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+      "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Terra’s Parting Shot",
+      "category": "Other",
+      "published": "2026-12-17T05:00:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+      "source": "NASA news"
+    },
+    {
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "category": "Mars",
+      "published": "2026-12-16T23:03:19+00:00",
+      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team neede",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s X-59 Completes 50th Flight",
+      "category": "Other",
+      "published": "2026-12-16T21:13:32+00:00",
+      "url": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/",
+      "summary": "NASA’s X-59 quiet supersonic research aircraft completed its historic 50th flight Dec. 15, bringing the team even closer to measuring the aircraft’s unique sounds in the coming year. The flight, based out of NASA’s Armstrong Fligh",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "category": "Science",
+      "published": "2026-12-16T21:08:26+00:00",
+      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+      "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundar",
+      "source": "NASA news"
+    },
+    {
+      "title": "X-ray Telescope Ends Operations, Crew Works Science and Spacesuits",
+      "category": "Science",
+      "published": "2026-12-16T19:46:19+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/",
+      "summary": "An X-ray observatory has completed operations and the Expedition 75 crew is busy studying space biology midweek aboard the International Space Station. The orbital residents also configured spacewalking gear, inspected SpaceX Drag",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
+      "category": "Other",
+      "published": "2026-12-16T19:15:55+00:00",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
+      "summary": "Demonstrating new capabilities for autonomous aerial exploration on Mars, NASA’s SkyFall mission has entered its next phase of development. Over the course of several weeks in October and November, a multi-institutional team of en",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "category": "Other",
+      "published": "2026-12-16T18:53:01+00:00",
+      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+      "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on l",
+      "source": "NASA news"
+    },
+    {
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
+      "category": "Science",
+      "published": "2026-12-16T16:45:01+00:00",
+      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+      "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This",
+      "source": "NASA news"
+    },
+    {
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "category": "Science",
+      "published": "2026-12-16T16:00:54+00:00",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NAS",
+      "source": "NASA news"
+    },
+    {
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "category": "Other",
+      "published": "2026-12-16T13:16:11+00:00",
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. ",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "category": "Science",
+      "published": "2026-12-16T13:06:22+00:00",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+      "source": "NASA news"
+    },
     {
       "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
       "category": "Other",
@@ -714,111 +810,15 @@
       "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
       "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to re",
       "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
-      "category": "Other",
-      "published": "2026-12-07T20:30:27+00:00",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
-      "summary": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
-      "source": "NASA news"
-    },
-    {
-      "title": "Crew Uses Microgravity to Improve Wound and Muscle Treatments",
-      "category": "Space Station",
-      "published": "2026-12-07T19:26:19+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/07/crew-uses-microgravity-to-improve-wound-and-muscle-treatments/",
-      "summary": "Expedition 75 began the week researching wound healing techniques and treatments for muscle conditions in weightlessness to observe biomedical phenomena difficult or impossible to achieve in Earth’s gravity. The International Spac",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "APOD: 2026 December 7 – Deep Andromeda",
-      "category": "Other",
-      "published": "2026-12-07T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-      "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fas",
-      "source": "NASA news"
-    },
-    {
-      "title": "A Greener Anatahan",
-      "category": "Other",
-      "published": "2026-12-07T05:00:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
-      "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-      "source": "NASA news"
-    },
-    {
-      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-      "category": "Science",
-      "published": "2026-12-06T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-      "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph o",
-      "source": "NASA news"
-    },
-    {
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "category": "Other",
-      "published": "2026-12-05T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our f",
-      "source": "NASA news"
-    },
-    {
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "category": "Other",
-      "published": "2026-12-05T00:20:06+00:00",
-      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Stem and Muscle Cell Observations on Station Advancing Human Health",
-      "category": "Other",
-      "published": "2026-12-04T19:56:41+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/",
-      "summary": "Space biology and cargo operations wrapped up the week aboard the International Space Station. Expedition 75 peered at stem and muscle cell samples through specialized microscopes, continued unpacking a pair of cargo spacecraft, a",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Artemis III Crew Inspects Orion",
-      "category": "Artemis",
-      "published": "2026-12-04T17:19:39+00:00",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "category": "Other",
-      "published": "2026-12-04T15:22:27+00:00",
-      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "category": "Artemis",
-      "published": "2026-12-04T15:01:22+00:00",
-      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during th",
-      "source": "NASA Technology"
-    },
-    {
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "category": "Other",
-      "published": "2026-12-04T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-      "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our f",
-      "source": "NASA news"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "Great Egret at NASA Kennedy",
-    "url": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
-    "published": "2026-12-15T16:33:00+00:00",
+    "title": "OSIRIS-APEX Sees Earth from a Distance",
+    "url": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
+    "published": "2026-12-16T16:56:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 }
