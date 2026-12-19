@@ -1,16 +1,128 @@
 {
-  "updated_at": "2026-12-18T06:53:57+00:00",
+  "updated_at": "2026-12-19T06:38:44+00:00",
   "status": "updated",
   "sources": [
+    "NASA mission blogs",
     "NASA Artemis",
-    "NASA news",
     "NASA Space Station",
     "NASA Artemis missions",
+    "NASA news",
     "NASA Technology",
-    "NASA Image of the Day",
-    "NASA mission blogs"
+    "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "category": "Science",
+      "published": "2026-12-19T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "category": "Other",
+      "published": "2026-12-19T03:21:02+00:00",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "category": "Engineering",
+      "published": "2026-12-18T23:22:21+00:00",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Dire",
+      "source": "NASA news"
+    },
+    {
+      "title": "Volume 4 – Issue 2",
+      "category": "Other",
+      "published": "2026-12-18T20:47:44+00:00",
+      "url": "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2/",
+      "summary": "April 1999 | Volume 4 – Issue 2",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "category": "Other",
+      "published": "2026-12-18T20:21:49+00:00",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Volume 2 – Issue 1",
+      "category": "Other",
+      "published": "2026-12-18T19:52:14+00:00",
+      "url": "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2/",
+      "summary": "January 1997 | Volume 2 – Issue 1",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Volume 2 Issue 1",
+      "category": "Other",
+      "published": "2026-12-18T19:44:43+00:00",
+      "url": "https://www.nasa.gov/blogs/general-blog/2026/12/18/volume-2-issue-1/",
+      "summary": "January 1997 | Volume 2 – Issue 1",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA Takes Quantum Communications to Skies",
+      "category": "Other",
+      "published": "2026-12-18T19:22:10+00:00",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently",
+      "source": "NASA news"
+    },
+    {
+      "title": "Biotech, Spacesuits, and Dragon Preps Wrap Up Workweek",
+      "category": "Other",
+      "published": "2026-12-18T19:15:39+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/",
+      "summary": "Expedition 75 wrapped up their week completing biotechnology to synthesize proteins, image living kidney cells, and test radiation-exposed medicine. The orbital residents are also preparing for next week’s spaceship relocation and",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Space Station Festivities",
+      "category": "Space Station",
+      "published": "2026-12-18T17:10:13+00:00",
+      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec.",
+      "source": "NASA Space Station"
+    },
+    {
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "category": "Other",
+      "published": "2026-12-18T16:56:28+00:00",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, t",
+      "source": "NASA news"
+    },
+    {
+      "title": "EIC: Earth Science Technology Office",
+      "category": "Engineering",
+      "published": "2026-12-18T16:00:00+00:00",
+      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation proc",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "category": "Other",
+      "published": "2026-12-18T15:42:24+00:00",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep sp",
+      "source": "NASA news"
+    },
+    {
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "category": "Other",
+      "published": "2026-12-18T15:27:54+00:00",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by c",
+      "source": "NASA news"
+    },
     {
       "title": "Perseverance Update: The Martian Graffiti Artist",
       "category": "Mars",
@@ -698,127 +810,15 @@
       "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
       "summary": "NASA’s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon payload passed its readiness review ahead of a multiday flight from the South Pole as part of the agency’s Long-Duration Balloon campaign that began Nov 1. Th",
       "source": "NASA mission blogs"
-    },
-    {
-      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-      "category": "Science",
-      "published": "2026-12-09T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-      "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Hunting for Hidden Fires in the Amazon",
-      "category": "Other",
-      "published": "2026-12-09T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-      "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
-      "source": "NASA news"
-    },
-    {
-      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-      "category": "Mars",
-      "published": "2026-12-09T02:03:37+00:00",
-      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-      "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigat",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-      "category": "Artemis",
-      "published": "2026-12-08T22:09:10+00:00",
-      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-      "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. N",
-      "source": "NASA Artemis missions"
-    },
-    {
-      "title": "December 2026 Satellite Puzzler",
-      "category": "Other",
-      "published": "2026-12-08T22:08:54+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
-      "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Selects First Vendors for Space Weather Constellation",
-      "category": "Science",
-      "published": "2026-12-08T21:00:31+00:00",
-      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-      "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements o",
-      "source": "NASA news"
-    },
-    {
-      "title": "Wound Healing and Lunar Construction Studies Top Research Schedule",
-      "category": "Other",
-      "published": "2026-12-08T20:41:30+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/",
-      "summary": "Research operations exploring wound healing techniques and lunar habitat construction topped the schedule aboard the International Space Station on Tuesday. The Expedition 75 residents also wore virtual reality goggles and blood p",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "category": "Mars",
-      "published": "2026-12-08T18:04:11+00:00",
-      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside abov",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-      "category": "Science",
-      "published": "2026-12-08T18:00:51+00:00",
-      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-      "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-      "category": "Mars",
-      "published": "2026-12-08T17:50:34+00:00",
-      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Mart",
-      "source": "NASA news"
-    },
-    {
-      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-      "category": "Mars",
-      "published": "2026-12-08T17:49:50+00:00",
-      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
-      "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topograph",
-      "source": "NASA news"
-    },
-    {
-      "title": "Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids",
-      "category": "Other",
-      "published": "2026-12-08T17:19:15+00:00",
-      "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
-      "summary": "Some meteor showers ask a lot from skywatchers: a pre-dawn alarm, a drive out past the last streetlight, competing with an intrusive Moon. The Geminids are more generous. They get going early, they run until dawn, and all you need",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA’s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science",
-      "category": "Mars",
-      "published": "2026-12-08T17:05:20+00:00",
-      "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
-      "summary": "NASA engineers are continuing to work on separate technical issues that paused science operations aboard the agency’s 2001 Mars Odyssey orbiter and Perseverance Mars rover. The Odyssey orbiter has come to the end of its mission, w",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Helps Study Fire Risk to Africa’s Largest Rainforest",
-      "category": "Other",
-      "published": "2026-12-08T16:23:51+00:00",
-      "url": "https://science.nasa.gov/blogs/science-news/2026/12/08/nasa-helps-study-fire-risk-to-africas-largest-rainforest/",
-      "summary": "A NASA-supported study explores the growing risk of fire in Africa’s Congo Basin and how Earth observations could help scientists better understand and track that threat.",
-      "source": "NASA mission blogs"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "Northern Coalsack Nebula",
-    "url": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
-    "published": "2026-12-17T17:15:00+00:00",
+    "title": "Space Station Festivities",
+    "url": "https://www.nasa.gov/image-detail/iss075e0311075/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+    "published": "2026-12-18T17:10:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 }
