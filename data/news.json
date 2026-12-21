@@ -1,16 +1,24 @@
 {
-  "updated_at": "2026-12-20T06:47:11+00:00",
+  "updated_at": "2026-12-21T07:32:25+00:00",
   "status": "updated",
   "sources": [
-    "NASA Space Station",
     "NASA Artemis",
-    "NASA mission blogs",
-    "NASA news",
     "NASA Artemis missions",
+    "NASA Space Station",
+    "NASA news",
     "NASA Technology",
-    "NASA Image of the Day"
+    "NASA Image of the Day",
+    "NASA mission blogs"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "category": "Science",
+      "published": "2026-12-21T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of ",
+      "source": "NASA news"
+    },
     {
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
       "category": "Other",
@@ -801,14 +809,6 @@
       "published": "2026-12-09T17:01:29+00:00",
       "url": "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/",
       "summary": "On Dec. 1, NASA’s Parker Solar Probe completed its 30th close approach to the Sun. The spacecraft checked in with flight controllers at the Johns Hopkins Applied Physics Laboratory, where Parker Solar Probe was also designed and b",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Nature’s 10: Ten People Who Shaped Science in 2026",
-      "category": "Science",
-      "published": "2026-12-09T15:50:24+00:00",
-      "url": "https://science.nasa.gov/blogs/honors/2026/12/09/natures-10-ten-people-who-shaped-science-in-2026/",
-      "summary": "Award: Nature’s 10 annually recognizes ten people who shaped science in the preceding year. Awarded to: Kelsey Young, Artemis II lunar science lead, NASA’s Goddard Space Flight Center in Greenbelt, Maryland. Young works on the int",
       "source": "NASA mission blogs"
     }
   ],
