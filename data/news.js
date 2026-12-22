@@ -1,16 +1,152 @@
 window.NASA_NEWS = {
-  "updated_at": "2026-12-21T07:32:25+00:00",
+  "updated_at": "2026-12-22T07:42:24+00:00",
   "status": "updated",
   "sources": [
+    "NASA mission blogs",
     "NASA Artemis",
     "NASA Artemis missions",
     "NASA Space Station",
     "NASA news",
     "NASA Technology",
-    "NASA Image of the Day",
-    "NASA mission blogs"
+    "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "category": "Science",
+      "published": "2026-12-22T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our f",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Troubleshooting Space Station Thermal System Issue",
+      "category": "Engineering",
+      "published": "2026-12-22T00:40:13+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
+      "summary": "NASA ground teams are assessing an issue with one of the International Space Station’s two external cooling loops, which help regulate temperatures to keep station systems operating. At approximately 8:30 a.m. CST Monday, the affe",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "category": "Other",
+      "published": "2026-12-21T23:43:48+00:00",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is win",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "category": "Artemis",
+      "published": "2026-12-21T22:06:50+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. ",
+      "source": "NASA Artemis missions"
+    },
+    {
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "category": "Artemis",
+      "published": "2026-12-21T21:27:20+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by thei",
+      "source": "NASA Artemis missions"
+    },
+    {
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "category": "Other",
+      "published": "2026-12-21T21:05:16+00:00",
+      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+      "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "category": "Other",
+      "published": "2026-12-21T20:28:21+00:00",
+      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+      "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+      "source": "NASA news"
+    },
+    {
+      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "category": "Science",
+      "published": "2026-12-21T20:25:40+00:00",
+      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+      "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking ",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Ascent Spacecraft Completes Initial Thruster Tests",
+      "category": "Other",
+      "published": "2026-12-21T20:20:18+00:00",
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/21/apdm-thruster-tests/",
+      "summary": "NASA’s APDM (ASCENT Propulsion Dual Mode) spacecraft is officially warming up its engines in low Earth orbit. On Dec. 12, APDM executed the first priming pulses of its chemical thruster. These brief, controlled pulses allow engine",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "category": "Artemis",
+      "published": "2026-12-21T19:56:24+00:00",
+      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for p",
+      "source": "NASA Artemis missions"
+    },
+    {
+      "title": "Volume 13 – Issue 3",
+      "category": "Other",
+      "published": "2026-12-21T18:52:54+00:00",
+      "url": "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/21/volume-13-issue-3/",
+      "summary": "July 2009 | Volume 13 – Issue 3",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "category": "Other",
+      "published": "2026-12-21T16:36:57+00:00",
+      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+      "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission a",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+      "category": "Science",
+      "published": "2026-12-21T15:00:28+00:00",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+      "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
+      "category": "Other",
+      "published": "2026-12-21T14:06:48+00:00",
+      "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
+      "summary": "The first scientific balloon flight of this year’s NASA Long-Duration Balloon campaign from Antarctica reached its float altitude after lifting off from the agency’s facility located near the U.S. National Science Foundation’s McM",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Crew Redocks Dragon Spacecraft to Different Station Port",
+      "category": "Other",
+      "published": "2026-12-21T12:11:53+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
+      "summary": "At 7:08 a.m. EST, NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov relocated their SpaceX Dragon spacecraft to the space-facing por",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Dragon Spacecraft Undocks from Station to Switch Ports",
+      "category": "Other",
+      "published": "2026-12-21T11:23:01+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/",
+      "summary": "The SpaceX Dragon spacecraft carrying NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov undocked at 6:20 a.m. EST from the forward-f",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Crew Boards Dragon for Station Port Relocation",
+      "category": "Other",
+      "published": "2026-12-21T11:03:11+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-boards-dragon-for-station-port-relocation/",
+      "summary": "NASA is streaming the relocation of the agency’s SpaceX Crew-13 Dragon spacecraft from the forward port of the International Space Station’s Harmony module to its space-facing port.",
+      "source": "NASA mission blogs"
+    },
     {
       "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
       "category": "Science",
@@ -674,151 +810,15 @@ window.NASA_NEWS = {
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/objects-with-lift-interactive/",
       "summary": "BEGINNER’S GUIDE TO AERONAUTICS Objects with Lift Interactive Lift Lift is a force generated by turning a flow. Many different objects can generate a lift force and there many factors which influence the generation of lift. The le",
       "source": "NASA news"
-    },
-    {
-      "title": "Fluid Dynamics Interactive",
-      "category": "Other",
-      "published": "2026-12-11T16:40:35+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fluid-dynamics/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fluid Dynamics Interactive Angle of Attack As a wing moves through the air, the wing is inclined to the flight direction at some angle. The angle between the chord line and the flight direction is c",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Voyager 1 Sending Data to Earth Again",
-      "category": "Science",
-      "published": "2026-12-11T00:44:45+00:00",
-      "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
-      "summary": "On Dec. 8, NASA’s Voyager 1 resumed sending engineering data to Earth. The spacecraft had unexpectedly stopped transmitting data on Nov. 14 but continued to send what’s called a carrier signal, the radio signal that normally carri",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Rock Patterns on Moon Reveal Hidden History, NASA Scientists Find",
-      "category": "Other",
-      "published": "2026-12-10T21:11:31+00:00",
-      "url": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/",
-      "summary": "NASA scientists studied how rocks are distributed across the Moon’s nearside lava plains to figure out what that pattern could reveal about a region’s geologic history. Using estimates of how rocky the surface is, based on surface",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Heart, Breath, and Exercise Studies Pack Crew Research Schedule on Station",
-      "category": "Other",
-      "published": "2026-12-10T19:02:24+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/",
-      "summary": "Biomedical research ensuring the Expedition 75 crew stays healthy while living in weightlessness filled the schedule aboard the International Space Station on Thursday. Scientific and life support hardware maintenance rounded out ",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "category": "Space Station",
-      "published": "2026-12-10T16:30:00+00:00",
-      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-      "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique en",
-      "source": "NASA Space Station"
-    },
-    {
-      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-      "category": "Engineering",
-      "published": "2026-12-10T14:40:16+00:00",
-      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-      "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrat",
-      "source": "NASA news"
-    },
-    {
-      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-      "category": "Other",
-      "published": "2026-12-10T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-      "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
-      "source": "NASA news"
-    },
-    {
-      "title": "A Wet Turnaround for the Four Corners",
-      "category": "Other",
-      "published": "2026-12-10T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-      "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "category": "Science",
-      "published": "2026-12-09T23:16:19+00:00",
-      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-      "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Pi",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "category": "Engineering",
-      "published": "2026-12-09T21:58:09+00:00",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-      "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deli",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-      "category": "Science",
-      "published": "2026-12-09T20:41:16+00:00",
-      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-      "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
-      "source": "NASA news"
-    },
-    {
-      "title": "Space Health, Cancer Treatments, Lunar Construction Top Research Schedule",
-      "category": "Other",
-      "published": "2026-12-09T20:34:54+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/09/space-health-cancer-treatments-lunar-construction-top-research-schedule/",
-      "summary": "Expedition 75 took advantage of microgravity to study advanced health monitoring, cancer treatments, and lunar construction techniques on Wednesday to promote innovation on and off the Earth.",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "category": "Artemis",
-      "published": "2026-12-09T19:47:42+00:00",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-      "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch p",
-      "source": "NASA Artemis missions"
-    },
-    {
-      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-      "category": "Science",
-      "published": "2026-12-09T19:46:11+00:00",
-      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-      "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear t",
-      "source": "NASA news"
-    },
-    {
-      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-      "category": "Other",
-      "published": "2026-12-09T19:26:45+00:00",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-      "summary": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry part",
-      "source": "NASA news"
-    },
-    {
-      "title": "A Colorful View from the International Space Station",
-      "category": "Space Station",
-      "published": "2026-12-09T18:50:48+00:00",
-      "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-      "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space statio",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Parker Solar Probe Marks 30th Solar Encounter",
-      "category": "Science",
-      "published": "2026-12-09T17:01:29+00:00",
-      "url": "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/",
-      "summary": "On Dec. 1, NASA’s Parker Solar Probe completed its 30th close approach to the Sun. The spacecraft checked in with flight controllers at the Johns Hopkins Applied Physics Laboratory, where Parker Solar Probe was also designed and b",
-      "source": "NASA mission blogs"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "Space Station Festivities",
-    "url": "https://www.nasa.gov/image-detail/iss075e0311075/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-    "published": "2026-12-18T17:10:00+00:00",
+    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+    "url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+    "published": "2026-12-21T19:57:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 };
