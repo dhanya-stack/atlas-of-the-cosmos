@@ -1,16 +1,72 @@
 {
-  "updated_at": "2026-12-22T07:42:24+00:00",
+  "updated_at": "2026-12-23T07:31:12+00:00",
   "status": "updated",
   "sources": [
     "NASA mission blogs",
+    "NASA Space Station",
+    "NASA Technology",
     "NASA Artemis",
     "NASA Artemis missions",
-    "NASA Space Station",
     "NASA news",
-    "NASA Technology",
     "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "category": "Other",
+      "published": "2026-12-23T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of o",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "category": "Artemis",
+      "published": "2026-12-22T22:28:49+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting n",
+      "source": "NASA Artemis missions"
+    },
+    {
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "category": "Engineering",
+      "published": "2026-12-22T21:57:06+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the Interna",
+      "source": "NASA Space Station"
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "category": "Other",
+      "published": "2026-12-22T20:29:55+00:00",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
+      "category": "Science",
+      "published": "2026-12-22T20:21:04+00:00",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+      "summary": "For the first time in more than a month, NASA’s Voyager 1 is returning science data to ground controllers on Earth. The mission team commanded the spacecraft to begin transmitting data from its science instruments on Dec. 17, and ",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA’s Roman Coronagraph Achieves Key Goal",
+      "category": "Other",
+      "published": "2026-12-22T18:11:58+00:00",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+      "summary": "The Coronagraph Instrument on NASA’s Nancy Grace Roman Space Telescope has passed a key milestone. The instrument, which suppresses the light from distant stars to reveal faint planets around them, blocked the light from a star by",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Space Out in the Large Magellanic Cloud",
+      "category": "Other",
+      "published": "2026-12-22T15:57:10+00:00",
+      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a",
+      "source": "NASA news"
+    },
     {
       "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
       "category": "Science",
@@ -754,71 +810,15 @@
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fun-with-gliders/",
       "summary": "BEGINNER’S GUIDE TO AERONAUTICS Glider A glider is a special kind of aircraft that has no engine. In flight, a glider has three forces acting on it as compared to the four forces that act on a powered aircraft. Both types of aircr",
       "source": "NASA news"
-    },
-    {
-      "title": "Space Shuttle as a Glider",
-      "category": "Other",
-      "published": "2026-12-11T16:45:07+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/space-shuttle-as-a-glider/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Space Shuttle as a Glider Glider A glider is a special kind of aircraft that has no engine. In flight, a glider has three forces acting on it as compared to the four forces that act on a powered air",
-      "source": "NASA news"
-    },
-    {
-      "title": "Vector Balance of Forces–Glider",
-      "category": "Other",
-      "published": "2026-12-11T16:44:33+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vector-balance-of-forces-glider/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Vector Balance of Forces–Glider Balance of Forces This page shows the balance of forces on a descending glider. There are three forces acting on the glider; weight, lift, and drag. Forces are vector",
-      "source": "NASA news"
-    },
-    {
-      "title": "Glider Trajectory Problem",
-      "category": "Other",
-      "published": "2026-12-11T16:44:17+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/glider-trajectory-problem/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Glider Trajectory—Problem Glider A glider is a special kind of aircraft that has no engine. Paper airplanes are the most obvious example, but gliders come in a wide range of sizes. Toy gliders, made",
-      "source": "NASA news"
-    },
-    {
-      "title": "Aircraft Wing Interactive",
-      "category": "Other",
-      "published": "2026-12-11T16:42:50+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-wing-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Wing Interactive General Instructions This program is intended for undergraduate students and is designed to be interactive. There are a variety of choices that you must make regarding the ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Student Airfoil Interactive",
-      "category": "Other",
-      "published": "2026-12-11T16:42:30+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/student-airfoil-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Student Airfoil Interactive With this simulator you can investigate how an aircraft wing produces lift and drag by changing the values of different factors that affect lift and the factors that affe",
-      "source": "NASA news"
-    },
-    {
-      "title": "Flaps and Slats Interactive",
-      "category": "Other",
-      "published": "2026-12-11T16:41:31+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/flaps-and-slats-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Flaps and Slats Interactive Lift of a Wing The amount of lift generated by a wing depends on the shape of the airfoil, the wing area, and the aircraft velocity. Flaps and Slats During takeoff and la",
-      "source": "NASA news"
-    },
-    {
-      "title": "Objects with Lift Interactive",
-      "category": "Other",
-      "published": "2026-12-11T16:41:14+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/objects-with-lift-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Objects with Lift Interactive Lift Lift is a force generated by turning a flow. Many different objects can generate a lift force and there many factors which influence the generation of lift. The le",
-      "source": "NASA news"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-    "url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
-    "published": "2026-12-21T19:57:00+00:00",
+    "title": "Space Out in the Large Magellanic Cloud",
+    "url": "https://www.nasa.gov/image-detail/lmc-bar/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
+    "published": "2026-12-22T15:57:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 }
