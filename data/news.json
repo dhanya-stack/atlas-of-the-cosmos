@@ -1,16 +1,80 @@
 {
-  "updated_at": "2026-12-23T07:31:12+00:00",
+  "updated_at": "2026-12-24T07:37:45+00:00",
   "status": "updated",
   "sources": [
-    "NASA mission blogs",
-    "NASA Space Station",
     "NASA Technology",
     "NASA Artemis",
+    "NASA Space Station",
     "NASA Artemis missions",
     "NASA news",
-    "NASA Image of the Day"
+    "NASA Image of the Day",
+    "NASA mission blogs"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "category": "Science",
+      "published": "2026-12-24T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our",
+      "source": "NASA news"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "category": "Other",
+      "published": "2026-12-23T22:42:08+00:00",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday acti",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Advances Artemis III Rocket Test Preparations, Spacecraft Build",
+      "category": "Artemis",
+      "published": "2026-12-23T19:20:32+00:00",
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/",
+      "summary": "Preparations continue at NASA’s Kennedy Space Center in Florida, where teams are readying the SLS (Space Launch System) rocket and twin solid rocket boosters for rollout from the Vehicle Assembly Building to Launch Pad 39B. Techni",
+      "source": "NASA Artemis"
+    },
+    {
+      "title": "Expedition 75 Crew Prepares for Christmas Eve Spacewalk",
+      "category": "Space Station",
+      "published": "2026-12-23T17:35:11+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/",
+      "summary": "Expedition 75 is preparing for a pair of spacewalks to replace a failed external pump module that circulates ammonia to cool International Space Station systems. The first spacewalk will see two astronauts exit the orbital outpost",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "category": "Other",
+      "published": "2026-12-23T17:00:09+00:00",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "category": "Mars",
+      "published": "2026-12-23T16:02:41+00:00",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated fo",
+      "source": "NASA news"
+    },
+    {
+      "title": "Christmas in Low Earth Orbit",
+      "category": "Science",
+      "published": "2026-12-23T15:53:02+00:00",
+      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukka",
+      "source": "NASA Space Station"
+    },
+    {
+      "title": "LOXSAT Launches to Advance Cryogenic Technologies in Space",
+      "category": "Other",
+      "published": "2026-12-23T15:16:33+00:00",
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/",
+      "summary": "The Liquid Oxygen Flight Demonstration, or LOXSAT payload successfully lifted off at 12:16 a.m. EST Wednesday, Dec. 23, beginning a mission that aims to advance technologies for storing and transferring cryogenic propellants in sp",
+      "source": "NASA mission blogs"
+    },
     {
       "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
       "category": "Other",
@@ -746,79 +810,15 @@
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
       "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object th",
       "source": "NASA news"
-    },
-    {
-      "title": "Free Fall without Air Resistance",
-      "category": "Other",
-      "published": "2026-12-11T17:04:40+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The we",
-      "source": "NASA news"
-    },
-    {
-      "title": "Falling Object with Air Resistance",
-      "category": "Other",
-      "published": "2026-12-11T17:04:24+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Aircraft Motion – Newton’s first law",
-      "category": "Other",
-      "published": "2026-12-11T17:03:30+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law st",
-      "source": "NASA news"
-    },
-    {
-      "title": "Aircraft Translations",
-      "category": "Other",
-      "published": "2026-12-11T17:03:11+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Airplane Parts and Function",
-      "category": "Other",
-      "published": "2026-12-11T17:02:03+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Fuselage",
-      "category": "Other",
-      "published": "2026-12-11T17:01:46+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the missi",
-      "source": "NASA news"
-    },
-    {
-      "title": "Paper Airplane Plans",
-      "category": "Other",
-      "published": "2026-12-11T16:45:41+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/paper-airplane-plans/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Paper Airplane Plans Glider A glider is a special kind of aircraft that has no engine. In flight, a glider has three forces acting on it as compared to the four forces that act on a powered aircraft",
-      "source": "NASA news"
-    },
-    {
-      "title": "Fun with Gliders",
-      "category": "Other",
-      "published": "2026-12-11T16:45:24+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fun-with-gliders/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Glider A glider is a special kind of aircraft that has no engine. In flight, a glider has three forces acting on it as compared to the four forces that act on a powered aircraft. Both types of aircr",
-      "source": "NASA news"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "Space Out in the Large Magellanic Cloud",
-    "url": "https://www.nasa.gov/image-detail/lmc-bar/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
-    "published": "2026-12-22T15:57:00+00:00",
+    "title": "Christmas in Low Earth Orbit",
+    "url": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg",
+    "published": "2026-12-23T15:55:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 }
