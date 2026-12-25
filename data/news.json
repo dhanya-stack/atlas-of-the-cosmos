@@ -1,16 +1,56 @@
 {
-  "updated_at": "2026-12-24T07:37:45+00:00",
+  "updated_at": "2026-12-25T07:50:17+00:00",
   "status": "updated",
   "sources": [
-    "NASA Technology",
-    "NASA Artemis",
-    "NASA Space Station",
+    "NASA mission blogs",
     "NASA Artemis missions",
     "NASA news",
+    "NASA Artemis",
+    "NASA Space Station",
     "NASA Image of the Day",
-    "NASA mission blogs"
+    "NASA Technology"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "category": "Science",
+      "published": "2026-12-25T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our f",
+      "source": "NASA news"
+    },
+    {
+      "title": "Astronauts Complete First Spacewalk for Thermal Repairs",
+      "category": "Engineering",
+      "published": "2026-12-24T18:52:02+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+      "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk concluded their spacewalk outside the International Space Station at 1:42 p.m. EST.",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Spacewalkers Exit Station to Replace Faulty Pump with Spare",
+      "category": "Space Station",
+      "published": "2026-12-24T12:25:40+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/",
+      "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk began a spacewalk at 7:22 a.m. EST outside the International Space Station to begin replacing a failed pump module on one of the space station’s ext",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
+      "category": "Engineering",
+      "published": "2026-12-24T11:00:56+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/",
+      "summary": "NASA is streaming live coverage as two astronauts prepare for a spacewalk outside the International Space Station to restore functionality to one of the orbiting complex’s two external cooling loops, which help regulate temperatur",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "category": "Science",
+      "published": "2026-12-24T10:00:00+00:00",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+      "source": "NASA news"
+    },
     {
       "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
       "category": "Science",
@@ -769,46 +809,6 @@
       "published": "2026-12-11T19:22:28+00:00",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
       "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA.",
-      "source": "NASA news"
-    },
-    {
-      "title": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health",
-      "category": "Other",
-      "published": "2026-12-11T18:47:19+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/",
-      "summary": "Muscle health, stem cells, and biocontamination were the primary research objectives aboard the International Space Station at the end of the week. The Expedition 75 crew members also conducted a muscle endurance test and organize",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA’s Roman Completes Orbital Insertion Burn, Arrives at L2",
-      "category": "Other",
-      "published": "2026-12-11T18:19:04+00:00",
-      "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
-      "summary": "NASA’s Nancy Grace Roman Space Telescope has officially arrived at its operational orbit around the second Sun-Earth Lagrange point (L2).",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA’s Perseverance Returns to Normal Radio Operations",
-      "category": "Mars",
-      "published": "2026-12-11T18:00:08+00:00",
-      "url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/",
-      "summary": "After resuming use of its primary UHF radio, NASA’s Perseverance Mars rover now is planning new science activities. Perseverance’s science operations were paused when its primary UHF radio, which sends data to Mars orbiters to rel",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Basic Object Motion",
-      "category": "Other",
-      "published": "2026-12-11T17:05:34+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes locat",
-      "source": "NASA news"
-    },
-    {
-      "title": "Motion of Free Falling Object",
-      "category": "Other",
-      "published": "2026-12-11T17:04:57+00:00",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object th",
       "source": "NASA news"
     }
   ],
