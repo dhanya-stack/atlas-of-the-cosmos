@@ -1,16 +1,56 @@
 {
-  "updated_at": "2026-12-27T07:29:55+00:00",
+  "updated_at": "2026-12-28T08:29:19+00:00",
   "status": "updated",
   "sources": [
-    "NASA mission blogs",
     "NASA Artemis",
+    "NASA Image of the Day",
+    "NASA mission blogs",
     "NASA Artemis missions",
-    "NASA Space Station",
     "NASA news",
-    "NASA Technology",
-    "NASA Image of the Day"
+    "NASA Space Station",
+    "NASA Technology"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "category": "Other",
+      "published": "2026-12-28T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our f",
+      "source": "NASA news"
+    },
+    {
+      "title": "Counting Down to 2027: Four",
+      "category": "Other",
+      "published": "2026-12-28T05:01:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+      "source": "NASA news"
+    },
+    {
+      "title": "Astronauts Complete Second Spacewalk for Pump Module Replacement",
+      "category": "Space Station",
+      "published": "2026-12-27T18:56:46+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+      "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk concluded their spacewalk outside the International Space Station at 1:23 p.m. EST after six hours and nine minutes.",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Second Spacewalk Begins to Replace Failed Pump Module",
+      "category": "Space Station",
+      "published": "2026-12-27T12:21:42+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
+      "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk began a spacewalk at 7:14 a.m. EST outside the International Space Station. During U.S. spacewalk 103, the crew members will continue replacing a fa",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "Astronauts Prep for Spacewalk to Continue Thermal Repairs",
+      "category": "Engineering",
+      "published": "2026-12-27T11:03:52+00:00",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/",
+      "summary": "NASA is streaming live coverage as two astronauts prepare for the second in a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops. The loops help regulate tempe",
+      "source": "NASA mission blogs"
+    },
     {
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
       "category": "Other",
@@ -770,46 +810,6 @@
       "url": "https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/",
       "summary": "They’re small but they’re mighty. Two satellites the size of microwaves are gearing up to observe high-altitude clouds made up of frozen crystals in Earth’s atmosphere. Together, these satellites make up NASA’s PolSIR (Polarized S",
       "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Data to Discovery Challenge",
-      "category": "Other",
-      "published": "2026-12-14T14:44:48+00:00",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar",
-      "source": "NASA news"
-    },
-    {
-      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-      "category": "Other",
-      "published": "2026-12-14T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-      "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Record Heat in California’s Coastal Waters",
-      "category": "Other",
-      "published": "2026-12-14T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA Wallops to Support December Rocket Launch",
-      "category": "Other",
-      "published": "2026-12-13T19:30:00+00:00",
-      "url": "https://www.nasa.gov/blogs/wallops/2026/12/13/nasa-wallops-to-support-december-rocket-launch/",
-      "summary": "NASA’s Wallops Flight Facility in Virginia is scheduled to support a suborbital vehicle launch during a window of December 13-22, 2026. The launch may be visible from the local Wallops area. No real-time launch status updates or l",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-      "category": "Artemis",
-      "published": "2026-12-13T16:59:26+00:00",
-      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-      "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signatu",
-      "source": "NASA news"
     }
   ],
   "feed_success_count": 7,
