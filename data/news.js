@@ -1,16 +1,72 @@
 window.NASA_NEWS = {
-  "updated_at": "2026-12-28T08:29:19+00:00",
+  "updated_at": "2026-12-29T08:36:05+00:00",
   "status": "updated",
   "sources": [
-    "NASA Artemis",
-    "NASA Image of the Day",
     "NASA mission blogs",
     "NASA Artemis missions",
-    "NASA news",
     "NASA Space Station",
-    "NASA Technology"
+    "NASA news",
+    "NASA Technology",
+    "NASA Artemis",
+    "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "category": "Other",
+      "published": "2026-12-29T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of o",
+      "source": "NASA news"
+    },
+    {
+      "title": "Counting Down to 2027: Three",
+      "category": "Other",
+      "published": "2026-12-29T05:00:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "source": "NASA news"
+    },
+    {
+      "title": "Artemis III SLS Short Stack Arrives at Pad for Tanking Test",
+      "category": "Artemis",
+      "published": "2026-12-28T22:54:45+00:00",
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+      "summary": "At approximately 4 p.m. EST on Monday, Dec. 28, NASA’s Artemis III SLS (Space Launch System) short stack rocket arrived at Launch Pad 39B after an 10-hour journey from the Vehicle Assembly Building at the agency’s Kennedy Space Ce",
+      "source": "NASA mission blogs"
+    },
+    {
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "category": "Artemis",
+      "published": "2026-12-28T20:58:44+00:00",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the coun",
+      "source": "NASA news"
+    },
+    {
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "category": "Other",
+      "published": "2026-12-28T15:25:51+00:00",
+      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "source": "NASA news"
+    },
+    {
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "category": "Science",
+      "published": "2026-12-28T15:13:01+00:00",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Artemis III SLS Short Stack Rolls to Pad for Tanking Test",
+      "category": "Artemis",
+      "published": "2026-12-28T12:38:40+00:00",
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+      "summary": "NASA’s Artemis III SLS (Space Launch System) rocket in the short stack configuration, which includes the core stage and solid rocket boosters without the upper stage or the Orion spacecraft, began rolling to Launch Pad 39B shortly",
+      "source": "NASA mission blogs"
+    },
     {
       "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
       "category": "Other",
@@ -754,71 +810,15 @@ window.NASA_NEWS = {
       "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
       "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
       "source": "NASA news"
-    },
-    {
-      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-      "category": "Other",
-      "published": "2026-12-15T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
-      "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Many Shades of Lake Magadi",
-      "category": "Other",
-      "published": "2026-12-15T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-      "source": "NASA news"
-    },
-    {
-      "title": "Biotechnology, Spacewalk Gear Start the Week for Expedition 75",
-      "category": "Engineering",
-      "published": "2026-12-14T23:09:06+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/14/biotechnology-spacewalk-gear-start-the-week-for-expedition-75/",
-      "summary": "Expedition 75 began the week continuing a busy slate of biotechnology research and configuring a variety of NASA and Roscosmos spacewalking hardware. The orbital residents also kept up the maintenance of scientific equipment and l",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "category": "Science",
-      "published": "2026-12-14T21:57:22+00:00",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an e",
-      "source": "NASA Space Station"
-    },
-    {
-      "title": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
-      "category": "Science",
-      "published": "2026-12-14T20:16:19+00:00",
-      "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/",
-      "summary": "The United Launch Alliance Atlas V rocket that will launch NASA’s Boeing Starliner-1 mission started stacking operations on Saturday inside the Vertical Integration Facility at Space Launch Complex 41 at Cape Canaveral Space Force",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "Cyclones Spinning in Opposite Directions",
-      "category": "Other",
-      "published": "2026-12-14T19:08:48+00:00",
-      "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north o",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s Mission to Study Ice Clouds Undergoes Integration",
-      "category": "Other",
-      "published": "2026-12-14T16:00:00+00:00",
-      "url": "https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/",
-      "summary": "They’re small but they’re mighty. Two satellites the size of microwaves are gearing up to observe high-altitude clouds made up of frozen crystals in Earth’s atmosphere. Together, these satellites make up NASA’s PolSIR (Polarized S",
-      "source": "NASA mission blogs"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "Christmas in Low Earth Orbit",
-    "url": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg",
-    "published": "2026-12-23T15:55:00+00:00",
+    "title": "Webb Telescope Brings Hidden Stars to Light",
+    "url": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg",
+    "published": "2026-12-28T15:33:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 };
