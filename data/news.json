@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:10:43+00:00",
+  "updated_at": "2026-12-31T08:12:40+00:00",
   "status": "updated",
   "sources": [
     "NASA mission blogs",
@@ -11,6 +11,54 @@
     "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "category": "Other",
+      "published": "2026-12-31T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our",
+      "source": "NASA news"
+    },
+    {
+      "title": "Counting Down to 2027: One",
+      "category": "Other",
+      "published": "2026-12-31T05:00:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "source": "NASA news"
+    },
+    {
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "category": "Engineering",
+      "published": "2026-12-30T20:20:27+00:00",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In reco",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "category": "Artemis",
+      "published": "2026-12-30T19:21:39+00:00",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with ",
+      "source": "NASA Artemis missions"
+    },
+    {
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "category": "Other",
+      "published": "2026-12-30T19:07:59+00:00",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen ",
+      "source": "NASA news"
+    },
+    {
+      "title": "Snowy Chicago",
+      "category": "Space Station",
+      "published": "2026-12-30T16:33:12+00:00",
+      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee Ri",
+      "source": "NASA Space Station"
+    },
     {
       "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
       "category": "Other",
@@ -762,63 +810,15 @@
       "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
       "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundar",
       "source": "NASA news"
-    },
-    {
-      "title": "X-ray Telescope Ends Operations, Crew Works Science and Spacesuits",
-      "category": "Science",
-      "published": "2026-12-16T19:46:19+00:00",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/",
-      "summary": "An X-ray observatory has completed operations and the Expedition 75 crew is busy studying space biology midweek aboard the International Space Station. The orbital residents also configured spacewalking gear, inspected SpaceX Drag",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
-      "category": "Other",
-      "published": "2026-12-16T19:15:55+00:00",
-      "url": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
-      "summary": "Demonstrating new capabilities for autonomous aerial exploration on Mars, NASA’s SkyFall mission has entered its next phase of development. Over the course of several weeks in October and November, a multi-institutional team of en",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "category": "Other",
-      "published": "2026-12-16T18:53:01+00:00",
-      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on l",
-      "source": "NASA news"
-    },
-    {
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "category": "Science",
-      "published": "2026-12-16T16:45:01+00:00",
-      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-      "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This",
-      "source": "NASA news"
-    },
-    {
-      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-      "category": "Science",
-      "published": "2026-12-16T16:00:54+00:00",
-      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-      "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NAS",
-      "source": "NASA news"
-    },
-    {
-      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-      "category": "Other",
-      "published": "2026-12-16T13:16:11+00:00",
-      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-      "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. ",
-      "source": "NASA news"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "Dramatic, Colorful Scene in Orion A",
-    "url": "https://www.nasa.gov/image-detail/chandra-orion-a/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
-    "published": "2026-12-29T15:25:00+00:00",
+    "title": "Snowy Chicago",
+    "url": "https://www.nasa.gov/image-detail/iss075e0327335/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
+    "published": "2026-12-30T16:36:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 }
