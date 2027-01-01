@@ -1,16 +1,64 @@
 {
-  "updated_at": "2026-12-31T08:12:40+00:00",
+  "updated_at": "2027-01-01T08:39:55+00:00",
   "status": "updated",
   "sources": [
+    "NASA Artemis missions",
     "NASA mission blogs",
     "NASA Artemis",
     "NASA Space Station",
-    "NASA Artemis missions",
-    "NASA news",
     "NASA Technology",
+    "NASA news",
     "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "category": "Other",
+      "published": "2027-01-01T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
+      "source": "NASA news"
+    },
+    {
+      "title": "2027 and Still Counting",
+      "category": "Other",
+      "published": "2027-01-01T05:00:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "source": "NASA news"
+    },
+    {
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "category": "Other",
+      "published": "2027-01-01T03:02:03+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances Ameri",
+      "source": "NASA news"
+    },
+    {
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "category": "Other",
+      "published": "2026-12-31T17:00:05+00:00",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcrip",
+      "source": "NASA news"
+    },
+    {
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "category": "Artemis",
+      "published": "2026-12-31T15:38:20+00:00",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Flo",
+      "source": "NASA Artemis missions"
+    },
+    {
+      "title": "Most Notable 2027 Astronomical Events: Your Yearlong Guide to the Night Sky",
+      "category": "Other",
+      "published": "2026-12-31T15:00:00+00:00",
+      "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
+      "summary": "The start of a new year is all about looking ahead, but we prefer looking up. In 2027, there’s plenty to enjoy for anyone willing to spend a little time under the stars. From meteor showers and planetary pairings to eclipses and s",
+      "source": "NASA mission blogs"
+    },
     {
       "title": "APOD: 2026 December 31 – A Year of Launches",
       "category": "Other",
@@ -762,63 +810,15 @@
       "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
       "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The ",
       "source": "NASA news"
-    },
-    {
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "category": "Other",
-      "published": "2026-12-17T16:52:46+00:00",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, an",
-      "source": "NASA news"
-    },
-    {
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "category": "Other",
-      "published": "2026-12-17T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our ",
-      "source": "NASA news"
-    },
-    {
-      "title": "Terra’s Parting Shot",
-      "category": "Other",
-      "published": "2026-12-17T05:00:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-      "source": "NASA news"
-    },
-    {
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "category": "Mars",
-      "published": "2026-12-16T23:03:19+00:00",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team neede",
-      "source": "NASA news"
-    },
-    {
-      "title": "NASA’s X-59 Completes 50th Flight",
-      "category": "Other",
-      "published": "2026-12-16T21:13:32+00:00",
-      "url": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/",
-      "summary": "NASA’s X-59 quiet supersonic research aircraft completed its historic 50th flight Dec. 15, bringing the team even closer to measuring the aircraft’s unique sounds in the coming year. The flight, based out of NASA’s Armstrong Fligh",
-      "source": "NASA mission blogs"
-    },
-    {
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "category": "Science",
-      "published": "2026-12-16T21:08:26+00:00",
-      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundar",
-      "source": "NASA news"
     }
   ],
   "feed_success_count": 7,
   "feed_failure_count": 1,
   "image_of_day": {
-    "title": "Snowy Chicago",
-    "url": "https://www.nasa.gov/image-detail/iss075e0327335/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
-    "published": "2026-12-30T16:36:00+00:00",
+    "title": "Artemis III SLS Short Stack Rolls Out",
+    "url": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg",
+    "published": "2026-12-31T15:38:00+00:00",
     "caption": "NASA Image of the Day · NASA"
   }
 }
