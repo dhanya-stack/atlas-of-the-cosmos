@@ -1,16 +1,24 @@
 window.NASA_NEWS = {
-  "updated_at": "2027-01-01T08:39:55+00:00",
+  "updated_at": "2027-01-02T07:59:37+00:00",
   "status": "updated",
   "sources": [
-    "NASA Artemis missions",
     "NASA mission blogs",
+    "NASA Artemis missions",
     "NASA Artemis",
     "NASA Space Station",
-    "NASA Technology",
     "NASA news",
+    "NASA Technology",
     "NASA Image of the Day"
   ],
   "articles": [
+    {
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "category": "Science",
+      "published": "2027-01-02T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "summary": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fas",
+      "source": "NASA news"
+    },
     {
       "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
       "category": "Other",
@@ -802,14 +810,6 @@ window.NASA_NEWS = {
       "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/",
       "summary": "NASA’s Low Earth Orbit Program and Boeing began the first portion of flight readiness reviews on Dec. 16 for the Starliner-1 mission. Launch of Boeing’s Starliner on an engineering evaluation mission is now targeting no earlier th",
       "source": "NASA mission blogs"
-    },
-    {
-      "title": "Northern Coalsack Nebula",
-      "category": "Other",
-      "published": "2026-12-17T17:13:58+00:00",
-      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The ",
-      "source": "NASA news"
     }
   ],
   "feed_success_count": 7,
